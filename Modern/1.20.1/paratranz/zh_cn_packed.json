@@ -17581,7 +17581,7 @@
     },
     {
         "key":"item.gtceu.ev_robot_arm",
-        "original":"4 Robot Arm"
+        "original":"EV Robot Arm"
     },
     {
         "key":"item.gtceu.ev_sensor",
@@ -17989,7 +17989,7 @@
     },
     {
         "key":"item.gtceu.hv_robot_arm",
-        "original":"3 Robot Arm"
+        "original":"HV Robot Arm"
     },
     {
         "key":"item.gtceu.hv_sensor",
@@ -18225,7 +18225,7 @@
     },
     {
         "key":"item.gtceu.iv_robot_arm",
-        "original":"5 Robot Arm"
+        "original":"IV Robot Arm"
     },
     {
         "key":"item.gtceu.iv_sensor",
@@ -18373,7 +18373,7 @@
     },
     {
         "key":"item.gtceu.luv_robot_arm",
-        "original":"6 Robot Arm"
+        "original":"LuV Robot Arm"
     },
     {
         "key":"item.gtceu.luv_sensor",
@@ -18461,7 +18461,7 @@
     },
     {
         "key":"item.gtceu.lv_robot_arm",
-        "original":"1 Robot Arm"
+        "original":"LV Robot Arm"
     },
     {
         "key":"item.gtceu.lv_sensor",
@@ -18693,7 +18693,7 @@
     },
     {
         "key":"item.gtceu.mv_robot_arm",
-        "original":"2 Robot Arm"
+        "original":"MV Robot Arm"
     },
     {
         "key":"item.gtceu.mv_sensor",
@@ -18969,7 +18969,7 @@
     },
     {
         "key":"item.gtceu.opv_robot_arm",
-        "original":"13 Robot Arm"
+        "original":"OpV Robot Arm"
     },
     {
         "key":"item.gtceu.opv_sensor",
@@ -20489,7 +20489,7 @@
     },
     {
         "key":"item.gtceu.uev_robot_arm",
-        "original":"10 Robot Arm"
+        "original":"UEV Robot Arm"
     },
     {
         "key":"item.gtceu.uev_sensor",
@@ -20545,7 +20545,7 @@
     },
     {
         "key":"item.gtceu.uhv_robot_arm",
-        "original":"9 Robot Arm"
+        "original":"UHV Robot Arm"
     },
     {
         "key":"item.gtceu.uhv_sensor",
@@ -20585,7 +20585,7 @@
     },
     {
         "key":"item.gtceu.uiv_robot_arm",
-        "original":"11 Robot Arm"
+        "original":"UIV Robot Arm"
     },
     {
         "key":"item.gtceu.uiv_sensor",
@@ -20677,7 +20677,7 @@
     },
     {
         "key":"item.gtceu.uv_robot_arm",
-        "original":"8 Robot Arm"
+        "original":"UV Robot Arm"
     },
     {
         "key":"item.gtceu.uv_sensor",
@@ -20725,7 +20725,7 @@
     },
     {
         "key":"item.gtceu.uxv_robot_arm",
-        "original":"12 Robot Arm"
+        "original":"UXV Robot Arm"
     },
     {
         "key":"item.gtceu.uxv_sensor",
@@ -20901,7 +20901,7 @@
     },
     {
         "key":"item.gtceu.zpm_robot_arm",
-        "original":"7 Robot Arm"
+        "original":"ZPM Robot Arm"
     },
     {
         "key":"item.gtceu.zpm_sensor",
