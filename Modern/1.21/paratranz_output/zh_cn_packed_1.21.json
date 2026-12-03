@@ -894,24 +894,6 @@
     "stage": 5
   },
   {
-    "key": "material.gtceu.hsse",
-    "original": "Hsse",
-    "translation": "高速钢-E",
-    "stage": 5
-  },
-  {
-    "key": "material.gtceu.hssg",
-    "original": "Hssg",
-    "translation": "高速钢-G",
-    "stage": 5
-  },
-  {
-    "key": "material.gtceu.hsss",
-    "original": "Hsss",
-    "translation": "高速钢-S",
-    "stage": 5
-  },
-  {
     "key": "material.gtceu.hydro_cracked_butadiene",
     "original": "Hydro Cracked Butadiene",
     "translation": "加氢裂化丁二烯",
@@ -1164,12 +1146,6 @@
     "stage": 5
   },
   {
-    "key": "tagprefix.buzzsaw_blade",
-    "original": "%s Buzzsaw Blade",
-    "translation": "%s圆锯锯片",
-    "stage": 5
-  },
-  {
     "key": "block.gtceu.connected_texture_test",
     "original": "Connected Texture Test",
     "translation": "连接纹理测试",
@@ -1330,5 +1306,761 @@
     "original": "§5Innate Enchantments:",
     "translation": "§5自带附魔：",
     "stage": 5
+  },
+  {
+    "key": "block.gtceu.ev_wireless_charger",
+    "original": "EV Wireless Charger",
+    "translation": "§5EV§r无线充电器",
+    "stage": 5
+  },
+  {
+    "key": "block.gtceu.hv_wireless_charger",
+    "original": "HV Wireless Charger",
+    "translation": "§6HV§r无线充电器",
+    "stage": 5
+  },
+  {
+    "key": "block.gtceu.iv_wireless_charger",
+    "original": "IV Wireless Charger",
+    "translation": "§9IV§r无线充电器",
+    "stage": 5
+  },
+  {
+    "key": "block.gtceu.luv_wireless_charger",
+    "original": "LuV Wireless Charger",
+    "translation": "§dLuV§r无线充电器",
+    "stage": 5
+  },
+  {
+    "key": "block.gtceu.lv_wireless_charger",
+    "original": "LV Wireless Charger",
+    "translation": "§7LV§r无线充电器",
+    "stage": 5
+  },
+  {
+    "key": "block.gtceu.mv_wireless_charger",
+    "original": "MV Wireless Charger",
+    "translation": "§bMV§r无线充电器",
+    "stage": 5
+  },
+  {
+    "key": "block.gtceu.opv_wireless_charger",
+    "original": "OpV Wireless Charger",
+    "translation": "§9OpV§r无线充电器",
+    "stage": 5
+  },
+  {
+    "key": "block.gtceu.uev_wireless_charger",
+    "original": "UEV Wireless Charger",
+    "translation": "§aUEV§r无线充电器",
+    "stage": 5
+  },
+  {
+    "key": "block.gtceu.uhv_wireless_charger",
+    "original": "UHV Wireless Charger",
+    "translation": "§4UHV§r无线充电器",
+    "stage": 5
+  },
+  {
+    "key": "block.gtceu.uiv_wireless_charger",
+    "original": "UIV Wireless Charger",
+    "translation": "§2UIV§r无线充电器",
+    "stage": 5
+  },
+  {
+    "key": "block.gtceu.uv_wireless_charger",
+    "original": "UV Wireless Charger",
+    "translation": "§3UV§r无线充电器",
+    "stage": 3
+  },
+  {
+    "key": "block.gtceu.uxv_wireless_charger",
+    "original": "UXV Wireless Charger",
+    "translation": "§eUXV§r无线充电器",
+    "stage": 3
+  },
+  {
+    "key": "block.gtceu.zpm_wireless_charger",
+    "original": "ZPM Wireless Charger",
+    "translation": "§cZPM§r无线充电器",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.machine.wireless_charger.enter_range",
+    "original": "§aYou have entered wireless charging range",
+    "translation": "§a你已进入无线充电区域",
+    "stage": 5
+  },
+  {
+    "key": "gtceu.machine.wireless_charger.left_range",
+    "original": "§cYou have left wireless charging range",
+    "translation": "§c你已离开无线充电区域",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.machine.wireless_charger.mode.standard",
+    "original": "Standard charging mode: %s block range",
+    "translation": "标准充电模式：范围%s格",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.machine.wireless_charger.mode.turbo",
+    "original": "Turbo charging mode: %s block range",
+    "translation": "涡轮充电模式：范围%s格",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.machine.wireless_charger.range.standard",
+    "original": "§7Standard: §7%s §7block range, 1A input, charges each item once per second",
+    "translation": "§7标准：范围§7%s§7格，输入1A，每秒为每个物品充电一次",
+    "stage": 5
+  },
+  {
+    "key": "gtceu.machine.wireless_charger.range.turbo",
+    "original": "§7Turbo: §7%s §7block range, 4A input, charges each item every 4 ticks",
+    "translation": "§7涡轮：范围§7%s§7格，输入4A，每 4 tick 为每个物品充电一次",
+    "stage": 5
+  },
+  {
+    "key": "gtceu.machine.wireless_charger.toggle",
+    "original": "§7Use a screwdriver to switch between standard and turbo mode",
+    "translation": "§7使用螺丝刀以在标准和涡轮模式之间切换",
+    "stage": 5
+  },
+  {
+    "key": "gtceu.machine.wireless_charger.tooltip",
+    "original": "Wirelessly charges EU and FE items carried by you and your team, including equipment.",
+    "translation": "为你和你的队伍携带的EU和FE物品（包括装备）无线充电。",
+    "stage": 5
+  },
+  {
+    "key": "config.gtceu.option.enableOreFortune",
+    "original": "enableOreFortune",
+    "translation": "启用矿石时运",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.andesite",
+    "original": "Andesite %s Ore",
+    "translation": "安山岩%s矿石",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.basalt",
+    "original": "Basalt %s Ore",
+    "translation": "玄武岩%s矿石",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.blackstone",
+    "original": "Blackstone %s Ore",
+    "translation": "黑石%s矿石",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.block",
+    "original": "Block of %s",
+    "translation": "%s块",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.bolt",
+    "original": "%s Bolt",
+    "translation": "%s螺栓",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.buzzsaw_blade",
+    "original": "%s Buzzsaw Blade",
+    "translation": "%s圆锯锯片",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.cable_gt_double",
+    "original": "2x %s Cable",
+    "translation": "2x%s线缆",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.cable_gt_hex",
+    "original": "16x %s Cable",
+    "translation": "16x%s线缆",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.cable_gt_octal",
+    "original": "8x %s Cable",
+    "translation": "8x%s线缆",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.cable_gt_quadruple",
+    "original": "4x %s Cable",
+    "translation": "4x%s线缆",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.cable_gt_single",
+    "original": "1x %s Cable",
+    "translation": "1x%s线缆",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.chainsaw_head",
+    "original": "%s Chainsaw Head",
+    "translation": "%s链锯头",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.chipped_gem",
+    "original": "Chipped %s",
+    "translation": "破碎的%s",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.crushed_ore",
+    "original": "Crushed %s Ore",
+    "translation": "粉碎%s矿石",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.deepslate",
+    "original": "Deepslate %s Ore",
+    "translation": "深板岩%s矿石",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.dense_plate",
+    "original": "Dense %s Plate",
+    "translation": "致密%s板",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.dense_plate.polymer",
+    "original": "Dense %s Sheet",
+    "translation": "致密%s片",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.diorite",
+    "original": "Diorite %s Ore",
+    "translation": "闪长岩%s矿石",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.door",
+    "original": "%s Door",
+    "translation": "%s门",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.double_plate",
+    "original": "Double %s Plate",
+    "translation": "双层%s板",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.double_plate.polymer",
+    "original": "Double %s Sheet",
+    "translation": "双层%s片",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.drill_head",
+    "original": "%s Drill Head",
+    "translation": "%s钻头",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.dust",
+    "original": "%s Dust",
+    "translation": "%s粉",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.dust.polymer",
+    "original": "%s Pulp",
+    "translation": "%s末",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.dye",
+    "original": "%s Dye",
+    "translation": "%s染料",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.endstone",
+    "original": "End %s Ore",
+    "translation": "末地石%s矿石",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.exquisite_gem",
+    "original": "Exquisite %s",
+    "translation": "精致的%s",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.fence",
+    "original": "%s Fence",
+    "translation": "%s栅栏",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.fence_gate",
+    "original": "%s Fence Gate",
+    "translation": "%s栅栏门",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.fine_wire",
+    "original": "Fine %s Wire",
+    "translation": "细%s导线",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.flawed_gem",
+    "original": "Flawed %s",
+    "translation": "有瑕的%s",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.flawless_gem",
+    "original": "Flawless %s",
+    "translation": "无瑕的%s",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.foil",
+    "original": "%s Foil",
+    "translation": "%s箔",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.foil.polymer",
+    "original": "Thin %s Sheet",
+    "translation": "薄%s片",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.frame",
+    "original": "%s Frame",
+    "translation": "%s框架",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.gear",
+    "original": "%s Gear",
+    "translation": "%s齿轮",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.gem",
+    "original": "%s",
+    "translation": "",
+    "stage": -1
+  },
+  {
+    "key": "tag_prefix.gtceu.granite",
+    "original": "Granite %s Ore",
+    "translation": "花岗岩%s矿石",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.gravel",
+    "original": "Gravel %s Ore",
+    "translation": "沙砾%s矿石",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.hot_ingot",
+    "original": "Hot %s Ingot",
+    "translation": "热%s锭",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.impure_dust",
+    "original": "Impure Pile of %s Dust",
+    "translation": "含杂%s粉",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.ingot",
+    "original": "%s Ingot",
+    "translation": "%s锭",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.ingot.polymer",
+    "original": "%s Ingot",
+    "translation": "%s条",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.lens",
+    "original": "%s Lens",
+    "translation": "%s透镜",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.log",
+    "original": "%s Log",
+    "translation": "%s原木",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.long_rod",
+    "original": "Long %s Rod",
+    "translation": "长%s杆",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.marble",
+    "original": "Marble %s Ore",
+    "translation": "大理岩%s矿石",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.netherrack",
+    "original": "Nether %s Ore",
+    "translation": "下界岩%s矿石",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.nugget",
+    "original": "%s Nugget",
+    "translation": "%s粒",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.nugget.polymer",
+    "original": "%s Chip",
+    "translation": "%s芯片",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_huge_fluid",
+    "original": "Huge %s Fluid Pipe",
+    "translation": "巨型%s流体管道",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_huge_item",
+    "original": "Huge %s Item Pipe",
+    "translation": "巨型%s物品管道",
+    "stage": 5
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_huge_restrictive",
+    "original": "Huge Restrictive %s Item Pipe",
+    "translation": "巨型低优先%s物品管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_large_fluid",
+    "original": "Large %s Fluid Pipe",
+    "translation": "大型%s流体管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_large_item",
+    "original": "Large %s Item Pipe",
+    "translation": "大型%s物品管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_large_restrictive",
+    "original": "Large Restrictive %s Item Pipe",
+    "translation": "大型低优先%s物品管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_nonuple_fluid",
+    "original": "Nonuple %s Fluid Pipe",
+    "translation": "九重%s流体管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_normal_fluid",
+    "original": "Normal %s Fluid Pipe",
+    "translation": "标准%s流体管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_normal_item",
+    "original": "Normal %s Item Pipe",
+    "translation": "标准%s物品管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_normal_restrictive",
+    "original": "Normal Restrictive %s Item Pipe",
+    "translation": "标准低优先%s物品管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_quadruple_fluid",
+    "original": "Quadruple %s Fluid Pipe",
+    "translation": "四重%s流体管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_small_fluid",
+    "original": "Small %s Fluid Pipe",
+    "translation": "小型%s流体管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_small_item",
+    "original": "Small %s Item Pipe",
+    "translation": "小型%s物品管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_small_restrictive",
+    "original": "Small Restrictive %s Item Pipe",
+    "translation": "小型低优先%s物品管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pipe_tiny_fluid",
+    "original": "Tiny %s Fluid Pipe",
+    "translation": "微型%s流体管道",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.planks",
+    "original": "%s Planks",
+    "translation": "%s木板",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.plate",
+    "original": "%s Plate",
+    "translation": "%s板",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.plate.polymer",
+    "original": "%s Sheet",
+    "translation": "%s片",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.pure_dust",
+    "original": "Purified Pile of %s Dust",
+    "translation": "洁净%s粉",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.purified_ore",
+    "original": "Purified %s Ore",
+    "translation": "纯净%s矿石",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.raw",
+    "original": "Raw %s",
+    "translation": "粗%s",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.raw_ore_block",
+    "original": "Block of Raw %s",
+    "translation": "粗%s块",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.red_granite",
+    "original": "Red Granite %s Ore",
+    "translation": "红花岗岩%s矿石",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.red_sand",
+    "original": "Red Sand %s Ore",
+    "translation": "红沙%s矿石",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.refined_ore",
+    "original": "Refined %s Ore",
+    "translation": "精炼%s矿石",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.ring",
+    "original": "%s Ring",
+    "translation": "%s环",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.rock",
+    "original": "%s",
+    "translation": "",
+    "stage": -1
+  },
+  {
+    "key": "tag_prefix.gtceu.rod",
+    "original": "%s Rod",
+    "translation": "%s杆",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.rotor",
+    "original": "%s Rotor",
+    "translation": "%s转子",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.round",
+    "original": "%s Round",
+    "translation": "%s滚珠",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.sand",
+    "original": "Sand %s Ore",
+    "translation": "沙子%s矿石",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.screw",
+    "original": "%s Screw",
+    "translation": "%s螺丝",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.screwdriver_tip",
+    "original": "%s Screwdriver Tip",
+    "translation": "%s螺丝刀刀头",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.slab",
+    "original": "%s Slab",
+    "translation": "%s台阶",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.small_dust",
+    "original": "Small Pile of %s Dust",
+    "translation": "小堆%s粉",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.small_dust.polymer",
+    "original": "Small Pile of %s Pulp",
+    "translation": "小堆%s末",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.small_gear",
+    "original": "Small %s Gear",
+    "translation": "小型%s齿轮",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.small_spring",
+    "original": "Small %s Spring",
+    "translation": "小型%s弹簧",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.spring",
+    "original": "%s Spring",
+    "translation": "%s弹簧",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.stairs",
+    "original": "%s Stairs",
+    "translation": "%s楼梯",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.stone",
+    "original": "%s Ore",
+    "translation": "%s矿石",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.surface_rock",
+    "original": "%s Surface Rock",
+    "translation": "地表岩石（%s）",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.tiny_dust",
+    "original": "Tiny Pile of %s Dust",
+    "translation": "小撮%s粉",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.tiny_dust.polymer",
+    "original": "Tiny Pile of %s Pulp",
+    "translation": "小撮%s末",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.tuff",
+    "original": "Tuff %s Ore",
+    "translation": "凝灰岩%s矿石",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.turbine_blade",
+    "original": "%s Turbine Blade",
+    "translation": "%s涡轮扇叶",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.wire_cutter_head",
+    "original": "%s Wire Cutter Head",
+    "translation": "%s剪线钳钳头",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.wire_gt_double",
+    "original": "2x %s Wire",
+    "translation": "2x%s导线",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.wire_gt_hex",
+    "original": "16x %s Wire",
+    "translation": "16x%s导线",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.wire_gt_octal",
+    "original": "8x %s Wire",
+    "translation": "8x%s导线",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.wire_gt_quadruple",
+    "original": "4x %s Wire",
+    "translation": "4x%s导线",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.wire_gt_single",
+    "original": "1x %s Wire",
+    "translation": "1x%s导线",
+    "stage": 3
+  },
+  {
+    "key": "tag_prefix.gtceu.wrench_tip",
+    "original": "%s Wrench Tip",
+    "translation": "%s扳手顶",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.machine.data_access_hatch.missing_research",
+    "original": "Missing Research Data!",
+    "translation": "缺少研究数据！",
+    "stage": 3
   }
 ]

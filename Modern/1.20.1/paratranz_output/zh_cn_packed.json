@@ -6456,21 +6456,9 @@
     "stage": 5
   },
   {
-    "key": "gtceu.key.armor_charging",
-    "original": "Armor Charging to Inventory Toggle",
-    "translation": "启用/禁用盔甲向物品栏充能",
-    "stage": 5
-  },
-  {
     "key": "gtceu.key.armor_hover",
     "original": "Armor Hover Toggle",
     "translation": "切换盔甲悬浮模式",
-    "stage": 5
-  },
-  {
-    "key": "gtceu.key.armor_mode_switch",
-    "original": "Armor Mode Switch",
-    "translation": "切换盔甲模式",
     "stage": 5
   },
   {
@@ -7650,16 +7638,10 @@
     "stage": 5
   },
   {
-    "key": "gtceu.multiblock.fusion_reactor.energy",
-    "original": "EU: %d / %d",
-    "translation": "EU：%d / %d",
-    "stage": 5
-  },
-  {
     "key": "gtceu.multiblock.fusion_reactor.heat",
-    "original": "Heat: %d",
-    "translation": "热量：%d",
-    "stage": 5
+    "original": "Heat: %s EU",
+    "translation": "热量：%s EU",
+    "stage": 3
   },
   {
     "key": "gtceu.multiblock.generation_eu",
@@ -11826,231 +11808,15 @@
     "stage": 5
   },
   {
-    "key": "mataarmor.hud.supply_mode",
-    "original": "Supply Mode: %s",
-    "translation": "供能模式：%s",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.energy_share.disable",
-    "original": "Energy Supply: Gadgets charging disabled",
-    "translation": "能量供给：工具充能已禁用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.energy_share.enable",
-    "original": "Energy Supply: Gadgets charging enabled",
-    "translation": "能量供给：工具充能已启用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.energy_share.error",
-    "original": "Energy Supply: §cNot enough power for gadgets charging!",
-    "translation": "能量供给：§c能量不足，无法为工具充能！",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.energy_share.tooltip",
-    "original": "Supply mode: %s",
-    "translation": "供能模式：%s",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.energy_share.tooltip.guide",
-    "original": "To change mode shift-right click when holding item",
-    "translation": "手持物品并潜行右击以更换模式",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.hud.energy_lvl",
-    "original": "Energy Level: %s",
-    "translation": "能量存储：%s",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.hud.fuel_lvl",
-    "original": "Fuel Level: %s",
-    "translation": "燃料存储：%s",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.hud.gravi_engine",
-    "original": "GraviEngine: %s",
-    "translation": "重力引擎：%s",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.hud.hover_mode",
-    "original": "Hover Mode: %s",
-    "translation": "悬浮模式：%s",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.hud.status.disabled",
-    "original": "§cOFF",
-    "translation": "§c关",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.hud.status.enabled",
-    "original": "§aON",
-    "translation": "§a开",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.jetpack.emergency_hover_mode",
-    "original": "Emergency Hover Mode Enabled!",
-    "translation": "紧急悬停模式已启用！",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.jetpack.hover.disable",
-    "original": "Jetpack: Hover Mode Disabled",
-    "translation": "喷气背包：悬停模式已禁用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.jetpack.hover.enable",
-    "original": "Jetpack: Hover Mode Enabled",
-    "translation": "喷气背包：悬停模式已启用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.message.nightvision.disabled",
-    "original": "§bNightVision: §cOff",
-    "translation": "§b夜视：§c关闭",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.message.nightvision.enabled",
-    "original": "§bNightVision: §aOn",
-    "translation": "§b夜视：§a开启",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.message.nightvision.error",
-    "original": "§cNot enough power!",
-    "translation": "§c能量不足！",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.nms.nightvision.disabled",
-    "original": "NanoMuscle™ Suite: NightVision Disabled",
-    "translation": "纳米肌体™套装：夜视已禁用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.nms.nightvision.enabled",
-    "original": "NanoMuscle™ Suite: NightVision Enabled",
-    "translation": "纳米肌体™套装：夜视已启用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.nms.nightvision.error",
-    "original": "NanoMuscle™ Suite: §cNot enough power!",
-    "translation": "纳米肌体™套装：§c能量不足！",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.nms.share.disable",
-    "original": "NanoMuscle™ Suite: Charging Disabled",
-    "translation": "纳米肌体™套装：供能模式已禁用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.nms.share.enable",
-    "original": "NanoMuscle™ Suite: Charging Enabled",
-    "translation": "纳米肌体™套装：供能模式已启用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.nms.share.error",
-    "original": "NanoMuscle™ Suite: §cNot enough power for charging!",
-    "translation": "纳米肌体™套装：§c能量不足，无法供能！",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.qts.nightvision.disabled",
-    "original": "QuarkTech™ Suite: NightVision Disabled",
-    "translation": "夸克高科™套装：夜视已禁用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.qts.nightvision.enabled",
-    "original": "QuarkTech™ Suite: NightVision Enabled",
-    "translation": "夸克高科™套装：夜视已启用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.qts.nightvision.error",
-    "original": "QuarkTech™ Suite: §cNot enough power!",
-    "translation": "夸克高科™套装：§c能量不足！",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.qts.share.disable",
-    "original": "QuarkTech™ Suite: Charging Disabled",
-    "translation": "夸克高科™套装：供能模式已禁用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.qts.share.enable",
-    "original": "QuarkTech™ Suite: Charging Enabled",
-    "translation": "夸克高科™套装：供能模式已启用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.qts.share.error",
-    "original": "QuarkTech™ Suite: §cNot enough power for charging!",
-    "translation": "夸克高科™套装：§c能量不足，无法供能！",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.tooltip.autoeat",
-    "original": "Replenishes Food Bar by Using Food from Inventory",
-    "translation": "使用物品栏中的食物补充饱食度",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.tooltip.breath",
-    "original": "Replenishes Underwater Breath Bar",
-    "translation": "补充氧气条",
-    "stage": 5
-  },
-  {
     "key": "metaarmor.tooltip.burning",
     "original": "Nullifies Burning",
     "translation": "扑灭身上的火焰",
     "stage": 5
   },
   {
-    "key": "metaarmor.tooltip.falldamage",
-    "original": "Nullifies Fall Damage",
-    "translation": "消除摔落伤害",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.tooltip.jump",
-    "original": "Increases Jump Height and Distance",
-    "translation": "提升跳跃高度与距离",
-    "stage": 5
-  },
-  {
     "key": "metaarmor.tooltip.potions",
     "original": "Nullifies Harmful Effects",
     "translation": "消除负面效果",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.tooltip.speed",
-    "original": "Increases Running Speed",
-    "translation": "提升奔跑速度",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.tooltip.stepassist",
-    "original": "Provides Step-Assist",
-    "translation": "提供步行辅助",
     "stage": 5
   },
   {
@@ -12225,12 +11991,6 @@
     "key": "metaitem.int_circuit.configuration",
     "original": "Configuration: %d",
     "translation": "配置：%d",
-    "stage": 5
-  },
-  {
-    "key": "metaitem.liquid_fuel_jetpack.tooltip",
-    "original": "Uses Combustion Generator Fuels for Thrust",
-    "translation": "利用内燃发电机的燃料来提供推进动力",
     "stage": 5
   },
   {
@@ -28128,27 +27888,9 @@
     "stage": 5
   },
   {
-    "key": "item.gtceu.advanced_electric_jetpack",
-    "original": "Advanced Electric Jetpack",
-    "translation": "进阶电力喷气背包",
-    "stage": 5
-  },
-  {
-    "key": "item.gtceu.advanced_quarktech_chestplate",
-    "original": "Advanced QuarkTech™ Suite Chestplate",
-    "translation": "夸克高科™进阶套装胸甲",
-    "stage": 5
-  },
-  {
     "key": "item.gtceu.dynamite",
     "original": "Dynamite",
     "translation": "炸药",
-    "stage": 5
-  },
-  {
-    "key": "item.gtceu.electric_jetpack",
-    "original": "Electric Jetpack",
-    "translation": "电力喷气背包",
     "stage": 5
   },
   {
@@ -28176,69 +27918,15 @@
     "stage": 5
   },
   {
-    "key": "item.gtceu.liquid_fuel_jetpack",
-    "original": "Liquid Fuel Jetpack",
-    "translation": "液体燃料喷气背包",
-    "stage": 5
-  },
-  {
     "key": "item.gtceu.mask_filter",
     "original": "Gas Mask Filter",
     "translation": "防毒面具过滤罐",
     "stage": 5
   },
   {
-    "key": "item.gtceu.nanomuscle_boots",
-    "original": "NanoMuscle™ Suite Boots",
-    "translation": "纳米肌体™套装靴子",
-    "stage": 5
-  },
-  {
-    "key": "item.gtceu.nanomuscle_chestplate",
-    "original": "NanoMuscle™ Suite Chestplate",
-    "translation": "纳米肌体™套装胸甲",
-    "stage": 5
-  },
-  {
-    "key": "item.gtceu.nanomuscle_helmet",
-    "original": "NanoMuscle™ Suite Helmet",
-    "translation": "纳米肌体™套装头盔",
-    "stage": 5
-  },
-  {
-    "key": "item.gtceu.nanomuscle_leggings",
-    "original": "NanoMuscle™ Suite Leggings",
-    "translation": "纳米肌体™套装护腿",
-    "stage": 5
-  },
-  {
     "key": "item.gtceu.nightvision_goggles",
     "original": "Nightvision Goggles",
     "translation": "夜视护目镜",
-    "stage": 5
-  },
-  {
-    "key": "item.gtceu.quarktech_boots",
-    "original": "QuarkTech™ Suite Boots",
-    "translation": "夸克高科™套装靴子",
-    "stage": 5
-  },
-  {
-    "key": "item.gtceu.quarktech_chestplate",
-    "original": "QuarkTech™ Suite Chestplate",
-    "translation": "夸克高科™套装胸甲",
-    "stage": 5
-  },
-  {
-    "key": "item.gtceu.quarktech_helmet",
-    "original": "QuarkTech™ Suite Helmet",
-    "translation": "夸克高科™套装头盔",
-    "stage": 5
-  },
-  {
-    "key": "item.gtceu.quarktech_leggings",
-    "original": "QuarkTech™ Suite Leggings",
-    "translation": "夸克高科™套装护腿",
     "stage": 5
   },
   {
@@ -30648,12 +30336,6 @@
     "stage": 5
   },
   {
-    "key": "gtceu.key.enable_boots",
-    "original": "Enable Boosted Jump",
-    "translation": "启用跳跃提升",
-    "stage": 5
-  },
-  {
     "key": "gtceu.key.enable_jetpack",
     "original": "Enable Jetpack",
     "translation": "启用喷气背包",
@@ -30711,24 +30393,6 @@
     "key": "item.gtceu.tool.lv_wirecutter",
     "original": "%s Wire Cutter (LV)",
     "translation": "%s剪线钳（LV）",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.hud.engine_enabled",
-    "original": "Engine Enabled: %s",
-    "translation": "引擎已启用：%s",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.jetpack.flight.disable",
-    "original": "Jetpack: Flight Disabled",
-    "translation": "喷气背包：飞行已禁用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.jetpack.flight.enable",
-    "original": "Jetpack: Flight Enabled",
-    "translation": "喷气背包：飞行已启用",
     "stage": 5
   },
   {
@@ -32226,12 +31890,6 @@
     "stage": 5
   },
   {
-    "key": "item.gtceu.advanced_nanomuscle_chestplate",
-    "original": "Advanced NanoMuscle™ Suite Chestplate",
-    "translation": "纳米肌体™进阶套装胸甲",
-    "stage": 5
-  },
-  {
     "key": "item.gtceu.tungsten_steel_fluid_cell",
     "original": "%s Tungstensteel Cell",
     "translation": "%s钨钢单元",
@@ -32307,12 +31965,6 @@
     "key": "message.gtceu.new_veins.name",
     "original": "Prospected %s!",
     "translation": "勘探到%s！",
-    "stage": 5
-  },
-  {
-    "key": "tagprefix.null",
-    "original": "%s Null",
-    "translation": "%s Null",
     "stage": 5
   },
   {
@@ -34854,12 +34506,6 @@
     "stage": 5
   },
   {
-    "key": "gtceu.key.enable_step_assist",
-    "original": "Enable StepAssist",
-    "translation": "启用步行辅助",
-    "stage": 5
-  },
-  {
     "key": "item.gtceu.tool.hv_screwdriver",
     "original": "%s Screwdriver (HV)",
     "translation": "%s螺丝刀（§6HV§r）",
@@ -34887,42 +34533,6 @@
     "key": "item.gtceu.tool.iv_screwdriver.tooltip",
     "original": "§8Adjusts Covers and Machines",
     "translation": "§8调整覆盖板和机器",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.nms.step_assist.disabled",
-    "original": "NanoMuscle™ Suite: StepAssist Disabled",
-    "translation": "纳米肌体™套装：步行辅助已禁用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.nms.step_assist.enabled",
-    "original": "NanoMuscle™ Suite: StepAssist Enabled",
-    "translation": "纳米肌体™套装：步行辅助已启用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.qts.step_assist.disabled",
-    "original": "QuarkTech™ Suite: StepAssist Disabled",
-    "translation": "夸克高科™套装：步行辅助已禁用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.qts.step_assist.enabled",
-    "original": "QuarkTech™ Suite: StepAssist Enabled",
-    "translation": "夸克高科™套装：步行辅助已启用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.qts.boosted_jump.disabled",
-    "original": "QuarkTech™ Suite: Jump Boost Disabled",
-    "translation": "夸克高科™套装：跳跃提升已禁用",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.qts.boosted_jump.enabled",
-    "original": "QuarkTech™ Suite: Jump Boost Enabled",
-    "translation": "夸克高科™套装：跳跃提升已启用",
     "stage": 5
   },
   {
@@ -34989,18 +34599,6 @@
     "key": "behavior.portable_scanner.mode.show_internal_info",
     "original": "Show internal debugging info",
     "translation": "显示内部调试信息",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.message.step_assist.disabled",
-    "original": "§bStep-Assist: §cOff",
-    "translation": "§b步行辅助：§c关",
-    "stage": 5
-  },
-  {
-    "key": "metaarmor.message.step_assist.enabled",
-    "original": "§bStep-Assist: §aOn",
-    "translation": "§b步行辅助：§a开",
     "stage": 5
   },
   {
@@ -36085,27 +35683,27 @@
   },
   {
     "key": "gtceu.multiblock.pattern.error.limited.max_count",
-    "original": "§cMaximum:§r %d has %d",
-    "translation": "§c最多：§r%d个，现有%d个",
-    "stage": 5
+    "original": "§cMaximum:§r %d, §cHas:§r %d",
+    "translation": "§c最多：§r%d个，§c现有：§r%d个",
+    "stage": 3
   },
   {
     "key": "gtceu.multiblock.pattern.error.limited.max_layer_count",
-    "original": "§cMaximum:§r %d per layer, has %d",
-    "translation": "§c最多：§r每层%d个，现有%d个",
-    "stage": 5
+    "original": "§cMaximum:§r %d per layer, §cHas:§r %d",
+    "translation": "§c最多：§r每层%d个，§c现有：§r%d个",
+    "stage": 3
   },
   {
     "key": "gtceu.multiblock.pattern.error.limited.min_count",
-    "original": "§cMinimum:§r %d has %d",
-    "translation": "§c最少：§r%d个，现有%d个",
-    "stage": 5
+    "original": "§cMinimum:§r %d, §cHas:§r %d",
+    "translation": "§c最少：§r%d个，§c现有：§r%d个",
+    "stage": 3
   },
   {
     "key": "gtceu.multiblock.pattern.error.limited.min_layer_count",
-    "original": "§cMinimum:§r %d per layer, has %d",
-    "translation": "§c最少：§r每层%d个，现有%d个",
-    "stage": 5
+    "original": "§cMinimum:§r %d per layer, §cHas:§r %d",
+    "translation": "§c最少：§r每层%d个，§c现有：§r%d个",
+    "stage": 3
   },
   {
     "key": "gtceu.multiblock.pattern.error.limited.range",
@@ -36318,12 +35916,6 @@
     "stage": 5
   },
   {
-    "key": "material.gtceu.null",
-    "original": "Null",
-    "translation": "无",
-    "stage": 5
-  },
-  {
     "key": "cover.item_smart_filter.recipe_type",
     "original": "Recipe Type",
     "translation": "配方类型",
@@ -36357,36 +35949,6 @@
     "key": "gtceu.tooltip.creation_tick",
     "original": "Created on overworld tick %d",
     "translation": "主世界第%d刻生成",
-    "stage": 5
-  },
-  {
-    "key": "gtceu.tooltip.item_handler_data",
-    "original": "Handler data: %s",
-    "translation": "处理器数据：%s",
-    "stage": 5
-  },
-  {
-    "key": "gtceu.tooltip.item_handler_source",
-    "original": "Handler source: %s",
-    "translation": "处理器来源：%s",
-    "stage": 5
-  },
-  {
-    "key": "gtceu.tooltip.location",
-    "original": "Location: %s (%d, %d, %d)",
-    "translation": "位置：%s（%d，%d，%d）",
-    "stage": 5
-  },
-  {
-    "key": "gtceu.tooltip.location_entity",
-    "original": "Entity: %s",
-    "translation": "实体：%s",
-    "stage": 5
-  },
-  {
-    "key": "gtceu.tooltip.location_slot",
-    "original": "Slot: %s",
-    "translation": "槽位：%s",
     "stage": 5
   },
   {
@@ -36694,5 +36256,869 @@
     "original": "Requires metal freezing",
     "translation": "需要金属冷冻",
     "stage": 5
+  },
+  {
+    "key": "gtceu.multiblock.turbine.no_rotor",
+    "original": "Missing Rotor",
+    "translation": "缺少转子",
+    "stage": 5
+  },
+  {
+    "key": "gtceu.multiblock.general.amp_volt",
+    "original": "%s §cA§a @ %s §r",
+    "translation": "%s§cA§a @ %s§r",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.multiblock.general.amp_volt_eut",
+    "original": "%s §cA§a @ %s §r(%s EU/t)",
+    "translation": "%s§cA§a @ %s§r（%s EU/t）",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.multiblock.general.energy_consumption",
+    "original": "Using %s",
+    "translation": "使用%s",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.multiblock.general.energy_consumption_waiting",
+    "original": "Trying to Use %s",
+    "translation": "尝试使用%s",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.multiblock.general.energy_production",
+    "original": "Producing %s",
+    "translation": "产出%s",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.multiblock.general.energy_production_waiting",
+    "original": "Trying to Produce %s",
+    "translation": "尝试产出%s",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.multiblock.general.eut",
+    "original": "%s EU/t",
+    "translation": "%s EU/t",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.multiblock.general.max_power",
+    "original": "Max Power: %s",
+    "translation": "最大功率：%s",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.autobuild.ae_blocks",
+    "original": "The following blocks are in AE:",
+    "translation": "AE 中存在如下方块：",
+    "stage": 5
+  },
+  {
+    "key": "gtceu.autobuild.missing_blocks",
+    "original": "The following blocks are missing:",
+    "translation": "缺失如下方块：",
+    "stage": 5
+  },
+  {
+    "key": "gtceu.autobuild.placed_blocks",
+    "original": "The following blocks were placed:",
+    "translation": "已放置如下方块：",
+    "stage": 5
+  },
+  {
+    "key": "gtceu.autobuild.unplaced_blocks",
+    "original": "Could not place some blocks. Obstructions are highlighted in-world.",
+    "translation": "无法放置某些方块，已在世界中高亮显示障碍物。",
+    "stage": 3
+  },
+  {
+    "key": "armor.gtceu.jetpack.emergency_hover",
+    "original": "Emergency Hover Mode Enabled!",
+    "translation": "紧急悬浮模式已启用！",
+    "stage": 5
+  },
+  {
+    "key": "armor.gtceu.jetpack.flight.disabled",
+    "original": "Thruster: Flight Disabled",
+    "translation": "推进器：飞行已禁用",
+    "stage": 5
+  },
+  {
+    "key": "armor.gtceu.jetpack.flight.enabled",
+    "original": "Thruster: Flight Enabled",
+    "translation": "推进器：飞行已启用",
+    "stage": 5
+  },
+  {
+    "key": "armor.gtceu.jetpack.hover.disabled",
+    "original": "Thruster: Hover Mode Disabled",
+    "translation": "推进器：悬浮模式已禁用",
+    "stage": 5
+  },
+  {
+    "key": "armor.gtceu.jetpack.hover.enabled",
+    "original": "Thruster: Hover Mode Enabled",
+    "translation": "推进器：悬浮模式已启用",
+    "stage": 5
+  },
+  {
+    "key": "armor.gtceu.night_vision.disabled",
+    "original": "§bNightVision: §cOff",
+    "translation": "§b夜视：§c关",
+    "stage": 5
+  },
+  {
+    "key": "armor.gtceu.night_vision.enabled",
+    "original": "§bNightVision: §aOn",
+    "translation": "§b夜视：§a开",
+    "stage": 5
+  },
+  {
+    "key": "armor.gtceu.night_vision.error",
+    "original": "NightVision: §cNot enough power!",
+    "translation": "夜视：§c能量不足！",
+    "stage": 5
+  },
+  {
+    "key": "behaviour.charger_linked",
+    "original": "Linked charger",
+    "translation": "已链接充电器",
+    "stage": 3
+  },
+  {
+    "key": "block.gtceu.equipment_foundry",
+    "original": "Equipment Foundry",
+    "translation": "装备铸造厂",
+    "stage": 5
+  },
+  {
+    "key": "emi.category.gtceu.equipment_foundry",
+    "original": "Equipment Foundry",
+    "translation": "装备铸造厂",
+    "stage": 5
+  },
+  {
+    "key": "gtceu.key.enable_night_vision",
+    "original": "Enable Night Vision",
+    "translation": "启用夜视",
+    "stage": 5
+  },
+  {
+    "key": "gtceu.key.modular_item_gui",
+    "original": "Armor Configuration",
+    "translation": "盔甲配置",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.armor_config.boots",
+    "original": "Boots",
+    "translation": "靴子",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.armor_config.charge_inventory",
+    "original": "Charge Inventory",
+    "translation": "充能物品栏",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.armor_config.chestplate",
+    "original": "Chestplate",
+    "translation": "胸甲",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.armor_config.helmet",
+    "original": "Helmet",
+    "translation": "头盔",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.armor_config.leggings",
+    "original": "Leggings",
+    "translation": "护腿",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.armor_config.no_modules",
+    "original": "No modules installed",
+    "translation": "未安装模块",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.armor_config.select",
+    "original": "Select an equipped armor piece",
+    "translation": "选择已装备的盔甲部件",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.armor_config.title",
+    "original": "Armor Configuration",
+    "translation": "盔甲配置",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.equipment_foundry.applied_to",
+    "original": "Applied to:",
+    "translation": "应用至：",
+    "stage": 3
+  },
+  {
+    "key": "gui.gtceu.equipment_foundry.module_item",
+    "original": "Module item:",
+    "translation": "模块物品：",
+    "stage": 3
+  },
+  {
+    "key": "gui.gtceu.equipment_foundry.supports_tiers",
+    "original": "Module tiers: %s-%s",
+    "translation": "模块等级：%s-%s",
+    "stage": 3
+  },
+  {
+    "key": "gui.gtceu.equipment_foundry.tier",
+    "original": "Viewing stats for tier: %s",
+    "translation": "当前查看：%s级的属性",
+    "stage": 3
+  },
+  {
+    "key": "gui.gtceu.equipment_foundry.tier_too_high",
+    "original": "No module item exists for this tier",
+    "translation": "此级没有模块物品存在",
+    "stage": 3
+  },
+  {
+    "key": "gui.gtceu.equipment_foundry.tooltip.tier_switch",
+    "original": "Left-click to increase tier by 1\nRight-click to decrease tier by 1",
+    "translation": "左键单击增加1\\n右键单击减少1",
+    "stage": 3
+  },
+  {
+    "key": "gui.gtceu.item_module.charge",
+    "original": "Charge:",
+    "translation": "电量：",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.item_module.empty_module_slot",
+    "original": "Empty",
+    "translation": "空",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.item_module.enabled",
+    "original": "Enabled:",
+    "translation": "已启用：",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.item_module.energy_limit",
+    "original": "Energy limit:",
+    "translation": "能量限制：",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.item_module.hover_mode",
+    "original": "Hover Mode",
+    "translation": "悬浮模式",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.item_module.hp",
+    "original": "HP:",
+    "translation": "HP：",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.item_module.jump_boost",
+    "original": "Boost:",
+    "translation": "提升：",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.item_module.jump_height_value",
+    "original": "+%s blocks",
+    "translation": "+%s格",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.item_module.omnidirectional_sprint",
+    "original": "Omnidirectional Sprint",
+    "translation": "全向疾跑",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.item_module.power",
+    "original": "Power:",
+    "translation": "增幅：",
+    "stage": 3
+  },
+  {
+    "key": "gui.gtceu.max_module_tier",
+    "original": "Max Module Tier: %s",
+    "translation": "最大模块等级：%s",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.module_slot.tiered",
+    "original": "Tiered (%s)",
+    "translation": "等级（%s）",
+    "stage": 3
+  },
+  {
+    "key": "gui.gtceu.module_slot.universal",
+    "original": "Universal",
+    "translation": "通用",
+    "stage": 3
+  },
+  {
+    "key": "gui.gtceu.module_slots",
+    "original": "Module slots:",
+    "translation": "模块槽：",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.modules",
+    "original": "Modules",
+    "translation": "模块",
+    "stage": 3
+  },
+  {
+    "key": "hud.gtceu.armor.energy_lvl",
+    "original": "Energy Level: %s",
+    "translation": "能量存储：（%s）",
+    "stage": 3
+  },
+  {
+    "key": "hud.gtceu.armor.engine_enabled",
+    "original": "Engine Enabled: %s",
+    "translation": "引擎启用：%s",
+    "stage": 3
+  },
+  {
+    "key": "hud.gtceu.armor.fuel_lvl",
+    "original": "Fuel Level: %s",
+    "translation": "燃料存储：%s",
+    "stage": 3
+  },
+  {
+    "key": "hud.gtceu.armor.hover_mode",
+    "original": "Hover Mode: %s",
+    "translation": "悬浮模式：%s",
+    "stage": 5
+  },
+  {
+    "key": "hud.gtceu.armor.status.disabled",
+    "original": "§cOFF",
+    "translation": "§c关",
+    "stage": 5
+  },
+  {
+    "key": "hud.gtceu.armor.status.enabled",
+    "original": "§aON",
+    "translation": "§a开",
+    "stage": 5
+  },
+  {
+    "key": "item.gtceu.hydraulic_boots",
+    "original": "Hydraulic Boots",
+    "translation": "液压靴子",
+    "stage": 5
+  },
+  {
+    "key": "item.gtceu.hydraulic_chestplate",
+    "original": "Hydraulic Chestplate",
+    "translation": "液压胸甲",
+    "stage": 5
+  },
+  {
+    "key": "item.gtceu.hydraulic_helmet",
+    "original": "Hydraulic Suite Helmet",
+    "translation": "液压头盔",
+    "stage": 5
+  },
+  {
+    "key": "item.gtceu.hydraulic_leggings",
+    "original": "Hydraulic Leggings",
+    "translation": "液压护腿",
+    "stage": 5
+  },
+  {
+    "key": "item.gtceu.liquid_fuel_thruster",
+    "original": "Liquid-Fueled Thruster",
+    "translation": "液体燃料推进器",
+    "stage": 5
+  },
+  {
+    "key": "item.gtceu.nano_fiber_boots",
+    "original": "Nano-Fiber Suit Boots",
+    "translation": "纳米纤维套装靴子",
+    "stage": 5
+  },
+  {
+    "key": "item.gtceu.nano_fiber_chestplate",
+    "original": "Nano-Fiber Suit Chestplate",
+    "translation": "纳米纤维套装胸甲",
+    "stage": 5
+  },
+  {
+    "key": "item.gtceu.nano_fiber_helmet",
+    "original": "Nano-Fiber Suit Helmet",
+    "translation": "纳米纤维套装头盔",
+    "stage": 5
+  },
+  {
+    "key": "item.gtceu.nano_fiber_leggings",
+    "original": "Nano-Fiber Suit Leggings",
+    "translation": "纳米纤维套装护腿",
+    "stage": 5
+  },
+  {
+    "key": "item.gtceu.netherite_plated",
+    "original": "Netherite-Plated %s",
+    "translation": "镀下界合金%s",
+    "stage": 5
+  },
+  {
+    "key": "item.gtceu.quark_matter_boots",
+    "original": "Quark-Matter Suit Boots",
+    "translation": "夸克物质套装靴子",
+    "stage": 3
+  },
+  {
+    "key": "item.gtceu.quark_matter_chestplate",
+    "original": "Quark-Matter Suit Chestplate",
+    "translation": "夸克物质套装胸甲",
+    "stage": 3
+  },
+  {
+    "key": "item.gtceu.quark_matter_helmet",
+    "original": "Quark-Matter Suit Helmet",
+    "translation": "夸克物质套装头盔",
+    "stage": 3
+  },
+  {
+    "key": "item.gtceu.quark_matter_leggings",
+    "original": "Quark-Matter Suit Leggings",
+    "translation": "夸克物质套装护腿",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.advanced_jetpack",
+    "original": "Advanced Electric Thruster",
+    "translation": "进阶电力推进器",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.advanced_jetpack.description",
+    "original": "Provides thrust for %1$s EU/t, or %2$s EU/t while sprinting. Sprint during Creative Flight for 2.4x speed (requires a battery module).",
+    "translation": "助推前进，消耗%1$s EU/t，疾跑时则消耗%2$s EU/t。创造飞行时，疾跑速度翻2.4倍（需要电池模块）。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.air_supplier",
+    "original": "Air Supplier Module",
+    "translation": "氧气供给器模块",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.air_supplier.description",
+    "original": "Replenishes the breath bar for %s EU per refill",
+    "translation": "补满氧气条，每次消耗%s EU",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.attack_damage",
+    "original": "Attack Damage Module (%s)",
+    "translation": "攻击伤害模块（%s）",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.attack_damage.description",
+    "original": "Increases attack damage by %1$s%%\nUses %2$s EU per melee hit.",
+    "translation": "攻击伤害增加%1$s%%\\n每次近战攻击消耗%2$s EU。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.attack_speed",
+    "original": "Attack Speed Module (%s)",
+    "translation": "攻击速度模块（%s）",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.attack_speed.description",
+    "original": "Increases attack speed by %1$s%%\nUses %2$s EU per melee hit.",
+    "translation": "攻击速度增加%1$s%%\\n每次近战攻击使用%2$s EU。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.auto_eat",
+    "original": "Auto Eat Module",
+    "translation": "自动进食模块",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.auto_eat.description",
+    "original": "Replenishes the food bar using food from inventory for %s EU for each item consumed",
+    "translation": "用物品栏中的食物补满饥饿条，每个物品消耗%s EU",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.battery",
+    "original": "Battery Module (%s)",
+    "translation": "电池模块（%s）",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.battery.description",
+    "original": "Allows the item to store energy or increases its capacity (capacity is equal to the battery's)",
+    "translation": "允许此物品存储能量或增加其容量（容量等于电池容量）",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.battery.hud.boots",
+    "original": "Boots battery: %s",
+    "translation": "靴子电池：%s",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.battery.hud.chestplate",
+    "original": "Chestplate battery: %s",
+    "translation": "胸甲电池：%s",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.battery.hud.helmet",
+    "original": "Helmet battery: %s",
+    "translation": "头盔电池：%s",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.battery.hud.info",
+    "original": "Storing %s/%s EU",
+    "translation": "存储%s/%s EU",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.battery.hud.leggings",
+    "original": "Leggings battery: %s",
+    "translation": "护腿电池：%s",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.battery.hud.suit",
+    "original": "Armor Power",
+    "translation": "装甲能量",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.block_reach",
+    "original": "Reach Module (%s)",
+    "translation": "触及模块（%s）",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.block_reach.description",
+    "original": "Increases block reach by %1$s blocks\nUses %2$s EU/t while enabled.",
+    "translation": "触及距离增加%1$s格\\n启用时持续消耗 %2$s EU/t。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.block_reach.short",
+    "original": "... by %s blocks",
+    "translation": "...增加%s格",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.creative_flight",
+    "original": "Creative Flight Module",
+    "translation": "创造飞行模块",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.creative_flight.description",
+    "original": "Uses %s EU/t to fly, can be used with thrusters for extra movement speed.",
+    "translation": "飞行时消耗%s EU/t，与推进器一同使用可增加移动速度。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.damage_block",
+    "original": "Energy Shield Module (%s)",
+    "translation": "能量护盾模块（%s）",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.damage_block.description",
+    "original": "Blocks any amount of damage with EU (%s EU per HP, requires any battery module)",
+    "translation": "使用EU抵挡任何数量的伤害（每HP消耗%s EU，需要电池模块）",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.damage_block.short",
+    "original": "%s EU per HP",
+    "translation": "%s EU每HP",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.fluid_storage",
+    "original": "Fluid Storage",
+    "translation": "流体存储",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.fluid_storage.current_stored",
+    "original": "Storing %s/%s mB of %s",
+    "translation": "存储%s/%s mB %s",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.fluid_storage.description",
+    "original": "Allows the item to store liquids or increases its capacity (capacity is equal to the tank's)",
+    "translation": "允许此物品存储流体或增加其容量（容量等于储罐容量）",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.jetpack",
+    "original": "Electric Thruster",
+    "translation": "电力推进器",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.jetpack.description",
+    "original": "Provides thrust for %s EU/t. Sprint during Creative Flight for 1.3x speed (requires a battery module).",
+    "translation": "助推前进，消耗%s EU/t。创造飞行时，疾跑速度翻1.3倍（需要电池模块）。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.jump_boost",
+    "original": "Jump Module (%s)",
+    "translation": "跳跃模块（%s）",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.jump_boost.description",
+    "original": "Increases jump height by %1$s blocks\nUses %2$s EU per jump.",
+    "translation": "提升跳跃高度%1$s格\\n每次跳跃消耗%2$s EU。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.liquid_fuel_jetpack",
+    "original": "Liquid-Fueled Thruster",
+    "translation": "液体燃料推进器",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.liquid_fuel_jetpack.description",
+    "original": "Provides thrust using liquid fuel (requires a fluid storage module, does not work with Creative Flight Modules)",
+    "translation": "消耗液体燃料以助推前进（需要流体存储模块，不能与创造飞行模块协同工作）",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.movement_speed",
+    "original": "Movement Speed Module (%s)",
+    "translation": "移动速度模块（%s）",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.movement_speed.description",
+    "original": "Increases movement speed by %1$s%%\nUses %2$s EU/t while moving.",
+    "translation": "移动速度提升%1$s%%\\n移动时持续消耗%2$s EU/t。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.night_vision",
+    "original": "Night Vision Module",
+    "translation": "夜视模块",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.night_vision.description",
+    "original": "Provides night vision for %s EU/t while active.",
+    "translation": "提供夜视，激活时持续消耗%s EU/t。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.ppe",
+    "original": "PPE Module",
+    "translation": "PPE模块",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.ppe.description",
+    "original": "Provides protection from environmental hazards if applied to all armor pieces",
+    "translation": "如盔甲的所有部分均加装，提供环境污染下的防护",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.sensor",
+    "original": "Explosion Reporting Module (%s)",
+    "translation": "爆炸报告模块（%s）",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.sensor.description",
+    "original": "Reports machine explosions (for machines placed by the player)",
+    "translation": "报告机器爆炸（对玩家放置的机器）",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.sensor.message",
+    "original": "%s exploded at (%d, %d, %d)",
+    "translation": "%s在（%d，%d，%d）爆炸",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.short_percentage",
+    "original": "... by %s%%",
+    "translation": "...增加%s%%",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.sneak_speed",
+    "original": "Sneak Speed Module (%s)",
+    "translation": "潜行速度模块（%s）",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.sneak_speed.description",
+    "original": "Sneaking speed: %1$s%% of walking speed before Swift Sneak. Capped at 100%%, including Swift Sneak.\nUses %2$s EU/t while moving crouched or crawling.",
+    "translation": "潜行速度：未计入迅捷潜行时，为行走速度的%1$s%%。封顶100%%，包括迅捷潜行的加成。\\n在下蹲或爬行时消耗%2$s EU/t。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.speed",
+    "original": "Running Speed Module (%s)",
+    "translation": "疾跑速度模块（%s）",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.speed.description",
+    "original": "Increases sprint speed by %1$s%%\nUses %2$s EU/t while sprinting.",
+    "translation": "疾跑速度提升%1$s%%\\n疾跑时持续消耗 %2$s EU/t。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.step_height",
+    "original": "Step Assist Module (%s)",
+    "translation": "步行辅助模块（%s）",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.step_height.description",
+    "original": "Increases step height by %1$s blocks\nUses %2$s EU/t while moving.",
+    "translation": "行走高度提升%1$s格\\n移动时持续消耗 %2$s EU/t。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.swim_speed",
+    "original": "Swim Speed Module (%s)",
+    "translation": "游泳速度模块（%s）",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.swim_speed.description",
+    "original": "Increases swim speed by %1$s%%\nUses %2$s EU/t while swimming.",
+    "translation": "游泳速度提升%1$s%%\\n游泳时持续消耗%2$s EU/t。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.wireless_charger",
+    "original": "Quantum Charger (%s)",
+    "translation": "量子充能器（%s）",
+    "stage": 5
+  },
+  {
+    "key": "module.gtceu.wireless_charger.description",
+    "original": "Links armor to a Battery Buffer or Power Substation across any distance and dimension (up to %s, configurable 1-16A). Right-click to link to storage.",
+    "translation": "在任何距离和维度下，将装甲连接至电池箱或蓄能变电站（最高%s，可配置1-16A）。右键以链接。",
+    "stage": 3
+  },
+  {
+    "key": "module.gtceu.wireless_charging.short",
+    "original": "Unlimited range, interdimensional, 1A %s max",
+    "translation": "无限距离，跨维度，1A 最高%s",
+    "stage": 3
+  },
+  {
+    "key": "tooltip.gtceu.armor.built_in_traits",
+    "original": "Built-in Traits:",
+    "translation": "内置特征：",
+    "stage": 5
+  },
+  {
+    "key": "tooltip.gtceu.configure_modular_armor",
+    "original": "Press [%s] to configure equipped armor",
+    "translation": "按下[%s]配置装备的装甲",
+    "stage": 3
+  },
+  {
+    "key": "tooltip.gtceu.netherite_plated",
+    "original": "Netherite Plating: +2 Module Slots",
+    "translation": "下界合金镀层：+2 模块槽位",
+    "stage": 5
+  },
+  {
+    "key": "gui.gtceu.cover.direction",
+    "original": "Direction: §r%s",
+    "translation": "方向：§r%s",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.tooltip.spoil_imminent",
+    "original": "Imminent",
+    "translation": "即将腐坏",
+    "stage": 3
+  },
+  {
+    "key": "tooltip.gtceu.armor.trait.fall_protection",
+    "original": "Fall damage protection",
+    "translation": "摔落伤害保护",
+    "stage": 3
+  },
+  {
+    "key": "tooltip.gtceu.armor.trait.fire_protection",
+    "original": "Fire protection",
+    "translation": "火焰保护",
+    "stage": 3
+  },
+  {
+    "key": "tooltip.gtceu.armor.trait.freeze_protection",
+    "original": "Freezing protection",
+    "translation": "冰冻保护",
+    "stage": 3
+  },
+  {
+    "key": "tooltip.gtceu.armor.trait.hazard_protection",
+    "original": "Hazard protection",
+    "translation": "危险物质保护",
+    "stage": 3
+  },
+  {
+    "key": "tooltip.gtceu.armor.trait.heat_protection",
+    "original": "Reduces damage from hot ingots by %s%%",
+    "translation": "热锭伤害减少%s%%",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.multiblock.fusion_reactor.capacity",
+    "original": "Capacity: %s EU",
+    "translation": "容量：%s EU",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.multiblock.fusion_reactor.stored",
+    "original": "Stored: %s EU",
+    "translation": "缓存：%s EU",
+    "stage": 3
+  },
+  {
+    "key": "gtceu.multiblock.show_error_pos",
+    "original": "Show Error Position",
+    "translation": "显示错误位置",
+    "stage": 3
   }
 ]
