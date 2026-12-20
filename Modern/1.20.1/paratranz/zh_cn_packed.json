@@ -145,7 +145,7 @@
     },
     {
         "key":"block.gtceu.assembly_line_grating",
-        "original":"Assembly Line Grating"
+        "original":"Grate Machine Casing"
     },
     {
         "key":"block.gtceu.assembly_line_unit",
@@ -225,7 +225,7 @@
     },
     {
         "key":"block.gtceu.bronze_gearbox",
-        "original":"Bronze Gearbox"
+        "original":"Bronze Gearbox Casing"
     },
     {
         "key":"block.gtceu.bronze_machine_casing",
@@ -277,7 +277,7 @@
     },
     {
         "key":"block.gtceu.clean_machine_casing",
-        "original":"Clean Machine Casing"
+        "original":"Clean Stainless Steel Casing"
     },
     {
         "key":"block.gtceu.cleanroom_glass",
@@ -445,7 +445,7 @@
     },
     {
         "key":"block.gtceu.frostproof_machine_casing",
-        "original":"Frostproof Machine Casing"
+        "original":"Frost-Proof Aluminium Machine Casing"
     },
     {
         "key":"block.gtceu.fusion_casing",
@@ -521,7 +521,7 @@
     },
     {
         "key":"block.gtceu.heatproof_machine_casing",
-        "original":"Heatproof Machine Casing"
+        "original":"Heat-Proof Invar Machine Casing"
     },
     {
         "key":"block.gtceu.high_power_casing",
@@ -573,7 +573,7 @@
     },
     {
         "key":"block.gtceu.inert_machine_casing",
-        "original":"Inert Machine Casing"
+        "original":"Chemically Inert PTFE Machine Casing"
     },
     {
         "key":"block.gtceu.iv_hermetic_casing",
@@ -613,7 +613,7 @@
     },
     {
         "key":"block.gtceu.large_scale_assembler_casing",
-        "original":"Large Scale Assembler Casing"
+        "original":"Large-Scale Assembler Casing"
     },
     {
         "key":"block.gtceu.laser_hazard_sign_block",
@@ -621,7 +621,7 @@
     },
     {
         "key":"block.gtceu.laser_safe_engraving_casing",
-        "original":"Laser Safe Engraving Casing"
+        "original":"Laser-Safe Engraving Casing"
     },
     {
         "key":"block.gtceu.light_blue_borderless_lamp",
@@ -921,7 +921,7 @@
     },
     {
         "key":"block.gtceu.palladium_substation",
-        "original":"Palladium Substation"
+        "original":"Palladium Substation Casing"
     },
     {
         "key":"block.gtceu.petrified_foam",
@@ -977,7 +977,7 @@
     },
     {
         "key":"block.gtceu.ptfe_pipe_casing",
-        "original":"Ptfe Pipe Casing"
+        "original":"PTFE Pipe Casing"
     },
     {
         "key":"block.gtceu.pump_deck",
@@ -1009,7 +1009,7 @@
     },
     {
         "key":"block.gtceu.reaction_safe_mixing_casing",
-        "original":"Reaction Safe Mixing Casing"
+        "original":"Reaction-Safe Mixing Casing"
     },
     {
         "key":"block.gtceu.red_borderless_lamp",
@@ -1069,7 +1069,7 @@
     },
     {
         "key":"block.gtceu.robust_machine_casing",
-        "original":"Robust Machine Casing"
+        "original":"Robust Tungstensteel Machine Casing"
     },
     {
         "key":"block.gtceu.rtm_alloy_coil_block",
@@ -1193,15 +1193,15 @@
     },
     {
         "key":"block.gtceu.stable_machine_casing",
-        "original":"Stable Machine Casing"
+        "original":"Stable Titanium Machine Casing"
     },
     {
         "key":"block.gtceu.stainless_steel_gearbox",
-        "original":"Stainless Steel Gearbox"
+        "original":"Stainless Steel Gearbox Casing"
     },
     {
         "key":"block.gtceu.stainless_steel_turbine_casing",
-        "original":"Stainless Steel Turbine Casing"
+        "original":"Stainless Turbine Casing"
     },
     {
         "key":"block.gtceu.steam_machine_casing",
@@ -1217,7 +1217,7 @@
     },
     {
         "key":"block.gtceu.steel_gearbox",
-        "original":"Steel Gearbox"
+        "original":"Steel Gearbox Casing"
     },
     {
         "key":"block.gtceu.steel_machine_casing",
@@ -1229,7 +1229,7 @@
     },
     {
         "key":"block.gtceu.steel_turbine_casing",
-        "original":"Steel Turbine Casing"
+        "original":"Magnalium Turbine Casing"
     },
     {
         "key":"block.gtceu.sterilizing_filter_casing",
@@ -1249,7 +1249,7 @@
     },
     {
         "key":"block.gtceu.sturdy_machine_casing",
-        "original":"Sturdy Machine Casing"
+        "original":"Sturdy HSS-E Machine Casing"
     },
     {
         "key":"block.gtceu.substation_capacitor.tooltip.empty",
@@ -1285,7 +1285,7 @@
     },
     {
         "key":"block.gtceu.titanium_gearbox",
-        "original":"Titanium Gearbox"
+        "original":"Titanium Gearbox Casing"
     },
     {
         "key":"block.gtceu.titanium_pipe_casing",
@@ -1353,7 +1353,7 @@
     },
     {
         "key":"block.gtceu.tungstensteel_gearbox",
-        "original":"Tungstensteel Gearbox"
+        "original":"Tungstensteel Gearbox Casing"
     },
     {
         "key":"block.gtceu.tungstensteel_pipe_casing",
@@ -1409,7 +1409,7 @@
     },
     {
         "key":"block.gtceu.vibration_safe_casing",
-        "original":"Vibration Safe Casing"
+        "original":"Vibration-Safe Casing"
     },
     {
         "key":"block.gtceu.void_hazard_sign_block",
@@ -1497,11 +1497,11 @@
     },
     {
         "key":"block.gtceu.yellow_stripes_block_a",
-        "original":"Yellow Stripes Block A"
+        "original":"Yellow Stripes Block (A)"
     },
     {
         "key":"block.gtceu.yellow_stripes_block_b",
-        "original":"Yellow Stripes Block B"
+        "original":"Yellow Stripes Block (B)"
     },
     {
         "key":"block.gtceu.yellow_studs",
@@ -1970,6 +1970,10 @@
     {
         "key":"common.gtceu.voiding_mode.fluid",
         "original":"Voiding §9Fluids"
+    },
+    {
+        "key":"common.gtceu.voiding_mode.info",
+        "original":"Allows for recipe outputs to be voided if there isn't enough space in output hatches."
     },
     {
         "key":"common.gtceu.voiding_mode.item",
@@ -4024,12 +4028,24 @@
         "original":"Left-click to increase tier by 1\nRight-click to decrease tier by 1"
     },
     {
+        "key":"gui.gtceu.fluid_hatch.output_filter_slot",
+        "original":"Filters the fluids which may be output into this hatch."
+    },
+    {
         "key":"gui.gtceu.fluid_locking.disabled",
         "original":"Fluid Locking Disabled"
     },
     {
         "key":"gui.gtceu.fluid_locking.enabled",
         "original":"Fluid Locking Enabled"
+    },
+    {
+        "key":"gui.gtceu.fluid_locking.info",
+        "original":"Locks this tank to a specific fluid."
+    },
+    {
+        "key":"gui.gtceu.fluid_locking.selected_fluid",
+        "original":"Locked Fluid"
     },
     {
         "key":"gui.gtceu.fluid_voiding.disabled",
@@ -4040,12 +4056,28 @@
         "original":"Fluid Voiding Enabled"
     },
     {
+        "key":"gui.gtceu.fluid_voiding.info",
+        "original":"Voids excess fluid when this tank is full."
+    },
+    {
+        "key":"gui.gtceu.item_bus.output_filter_slot",
+        "original":"Filters the items which may be output into this bus."
+    },
+    {
         "key":"gui.gtceu.item_locking.disabled",
         "original":"Item Locking Disabled"
     },
     {
         "key":"gui.gtceu.item_locking.enabled",
         "original":"Item Locking Enabled"
+    },
+    {
+        "key":"gui.gtceu.item_locking.info",
+        "original":"Locks this storage to a specific item."
+    },
+    {
+        "key":"gui.gtceu.item_locking.selected_item",
+        "original":"Locked Item"
     },
     {
         "key":"gui.gtceu.item_module.charge",
@@ -4094,6 +4126,10 @@
     {
         "key":"gui.gtceu.item_voiding.enabled",
         "original":"Item Voiding Enabled"
+    },
+    {
+        "key":"gui.gtceu.item_voiding.info",
+        "original":"Voids excess items when this storage is full."
     },
     {
         "key":"gui.gtceu.machine.active_machine_mode",
@@ -4397,7 +4433,7 @@
     },
     {
         "key":"gui.gtceu.machine.creative_computation.max_usage",
-        "original":"Max CWU/tick: %s"
+        "original":"Max CWU/t"
     },
     {
         "key":"gui.gtceu.machine.creative_energy.sink",
@@ -4496,12 +4532,16 @@
         "original":"Edit Filter Settings"
     },
     {
-        "key":"gui.gtceu.machine.fisher.fisher_mode.0",
-        "original":"Toggle junk items"
+        "key":"gui.gtceu.machine.fisher.toggle_junk.0",
+        "original":"Toggle Junk Items"
     },
     {
-        "key":"gui.gtceu.machine.fisher.fisher_mode.1",
-        "original":"Having this disabled costs 2 string per operation"
+        "key":"gui.gtceu.machine.fisher.toggle_junk.1",
+        "original":"§7By default, the Fisher will sometimes collect junk items."
+    },
+    {
+        "key":"gui.gtceu.machine.fisher.toggle_junk.2",
+        "original":"§7Disabling junk costs 2 string per operation."
     },
     {
         "key":"gui.gtceu.machine.fluid_filter_slot",
@@ -4648,6 +4688,10 @@
         "original":"This block is a controller of the multiblock structure. For building help, see structure template in JEI."
     },
     {
+        "key":"gui.gtceu.machine.item_collector.filter_slot",
+        "original":"Filters the items which are collected."
+    },
+    {
         "key":"gui.gtceu.machine.item_collector.range",
         "original":"Range:"
     },
@@ -4720,64 +4764,36 @@
         "original":"Supply §bOxygen§r to boost."
     },
     {
-        "key":"gui.gtceu.machine.large_miner.chunk_mode.disabled.0",
-        "original":"Chunk Mode Disabled: Click to Enable."
+        "key":"gui.gtceu.machine.large_miner.chunk_mode.disabled",
+        "original":"Chunk-Aligned Mode Disabled"
     },
     {
-        "key":"gui.gtceu.machine.large_miner.chunk_mode.disabled.1",
-        "original":"Switching requires an idle machine."
-    },
-    {
-        "key":"gui.gtceu.machine.large_miner.chunk_mode.enabled.0",
-        "original":"Chunk Mode Enabled: Click to Disable."
-    },
-    {
-        "key":"gui.gtceu.machine.large_miner.chunk_mode.enabled.1",
-        "original":"Switching requires an idle machine."
-    },
-    {
-        "key":"gui.gtceu.machine.large_miner.done",
-        "original":"Done!"
+        "key":"gui.gtceu.machine.large_miner.chunk_mode.enabled",
+        "original":"Chunk-Aligned Mode Enabled"
     },
     {
         "key":"gui.gtceu.machine.large_miner.error_radius",
         "original":"Cannot change radius while working!"
     },
     {
-        "key":"gui.gtceu.machine.large_miner.invfull",
-        "original":"Inventory Full!"
-    },
-    {
         "key":"gui.gtceu.machine.large_miner.needsfluid",
         "original":"Needs Drilling Fluid"
     },
     {
-        "key":"gui.gtceu.machine.large_miner.needspower",
-        "original":"Needs Power!"
+        "key":"gui.gtceu.machine.large_miner.requires_idle",
+        "original":"Cannot switch mode while running."
     },
     {
-        "key":"gui.gtceu.machine.large_miner.silk_touch.disabled.0",
-        "original":"Silk Touch Disabled: Click to Enable."
+        "key":"gui.gtceu.machine.large_miner.silk_touch.disabled",
+        "original":"Silk Touch Disabled"
     },
     {
-        "key":"gui.gtceu.machine.large_miner.silk_touch.disabled.1",
-        "original":"Switching requires an idle machine."
+        "key":"gui.gtceu.machine.large_miner.silk_touch.enabled",
+        "original":"Silk Touch Enabled"
     },
     {
-        "key":"gui.gtceu.machine.large_miner.silk_touch.enabled.0",
-        "original":"Silk Touch Enabled: Click to Disable."
-    },
-    {
-        "key":"gui.gtceu.machine.large_miner.silk_touch.enabled.1",
-        "original":"Switching requires an idle machine."
-    },
-    {
-        "key":"gui.gtceu.machine.large_miner.steam",
-        "original":"Needs Steam!"
-    },
-    {
-        "key":"gui.gtceu.machine.large_miner.working",
-        "original":"Working..."
+        "key":"gui.gtceu.machine.large_miner.vent",
+        "original":"Venting Blocked!"
     },
     {
         "key":"gui.gtceu.machine.large_turbine.efficiency",
@@ -4885,11 +4901,11 @@
     },
     {
         "key":"gui.gtceu.machine.maintenance.configurable_time",
-        "original":"Time: %fx"
+        "original":"Maintenance Frequency: %sx"
     },
     {
         "key":"gui.gtceu.machine.maintenance.configurable_time.changed_description",
-        "original":"Maintenance problems will occur at %fx the normal rate."
+        "original":"Maintenance problems will occur at %sx the normal rate."
     },
     {
         "key":"gui.gtceu.machine.maintenance.configurable_time.unchanged_description",
@@ -4948,6 +4964,10 @@
         "original":"Min Stack Size"
     },
     {
+        "key":"gui.gtceu.machine.me.stocking.min_stack_size_tooltip",
+        "original":"The minimum amount of an item or fluid present for it to be stocked."
+    },
+    {
         "key":"gui.gtceu.machine.me.stocking.stocking_settings",
         "original":"Stocking Settings"
     },
@@ -4957,7 +4977,7 @@
     },
     {
         "key":"gui.gtceu.machine.me.stocking.ticks_per_cycle_tooltip",
-        "original":"Tick Delay between input content update"
+        "original":"How often the stocking hatch will attempt to pull."
     },
     {
         "key":"gui.gtceu.machine.me.stocking_adv.min_fluid_count",
@@ -4982,6 +5002,14 @@
     {
         "key":"gui.gtceu.machine.me.stocking_adv.title",
         "original":"Configure Automatic Stocking"
+    },
+    {
+        "key":"gui.gtceu.machine.me_hatch.request_slot",
+        "original":"Request Slot"
+    },
+    {
+        "key":"gui.gtceu.machine.me_hatch.slot_controls",
+        "original":"L-CLICK to modify amount, R-CLICK to clear."
     },
     {
         "key":"gui.gtceu.machine.me_input.auto_pull",
@@ -5040,8 +5068,24 @@
         "original":"Toggle Auto-Pull"
     },
     {
+        "key":"gui.gtceu.machine.miner.current_position",
+        "original":"Current Position: %s"
+    },
+    {
+        "key":"gui.gtceu.machine.miner.done",
+        "original":"Done!"
+    },
+    {
+        "key":"gui.gtceu.machine.miner.end_position",
+        "original":"End Position: %s"
+    },
+    {
         "key":"gui.gtceu.machine.miner.fluid_usage",
         "original":"Uses §f%s mB/t §rof §f%s§r, doubled per overclock."
+    },
+    {
+        "key":"gui.gtceu.machine.miner.invfull",
+        "original":"Inventory Full!"
     },
     {
         "key":"gui.gtceu.machine.miner.multi.description",
@@ -5056,20 +5100,20 @@
         "original":"Produces §f3x§r more crushed ore than a §fMacerator§r."
     },
     {
+        "key":"gui.gtceu.machine.miner.needs_power",
+        "original":"Needs Power!"
+    },
+    {
         "key":"gui.gtceu.machine.miner.progress",
         "original":"Progress: %s/%s"
     },
     {
-        "key":"gui.gtceu.machine.miner.x",
-        "original":"sX: %s, mX: %s"
+        "key":"gui.gtceu.machine.miner.start_position",
+        "original":"Start Position: %s"
     },
     {
-        "key":"gui.gtceu.machine.miner.y",
-        "original":"sY: %s, mY: %s"
-    },
-    {
-        "key":"gui.gtceu.machine.miner.z",
-        "original":"sZ: %s, mZ: %s"
+        "key":"gui.gtceu.machine.miner.working",
+        "original":"Working..."
     },
     {
         "key":"gui.gtceu.machine.muffler.recovery_chance",
@@ -5102,6 +5146,14 @@
     {
         "key":"gui.gtceu.machine.network_switch.non_bridging.detailed",
         "original":"A Reception Hatch is linked to a machine which cannot bridge"
+    },
+    {
+        "key":"gui.gtceu.machine.object_holder.holder_slot.0",
+        "original":"Data Item Slot"
+    },
+    {
+        "key":"gui.gtceu.machine.object_holder.holder_slot.1",
+        "original":"Accepts §6Data Items§r."
     },
     {
         "key":"gui.gtceu.machine.output_line.exact_each",
@@ -5141,7 +5193,7 @@
     },
     {
         "key":"gui.gtceu.machine.pattern_buffer.shared_inventory.desc.1",
-        "original":"Allows powerful automation by storing catalysts"
+        "original":"Allows powerful automation by storing catalysts."
     },
     {
         "key":"gui.gtceu.machine.pattern_buffer.shared_inventory.title",
@@ -5149,7 +5201,7 @@
     },
     {
         "key":"gui.gtceu.machine.pattern_buffer.shared_tank.desc.0",
-        "original":"Shares inserted fluids/gasses/etc. with all patterns within buffer!"
+        "original":"Shares inserted fluids with all patterns within buffer!"
     },
     {
         "key":"gui.gtceu.machine.pattern_buffer.shared_tank.title",
@@ -5260,6 +5312,10 @@
         "original":"Venting Blocked!"
     },
     {
+        "key":"gui.gtceu.machine.steam_miner.needs_steam",
+        "original":"Needs Steam!"
+    },
+    {
         "key":"gui.gtceu.machine.terrain_resist",
         "original":"This Machine will not explode when exposed to the Elements"
     },
@@ -5282,6 +5338,10 @@
     {
         "key":"gui.gtceu.max_module_tier",
         "original":"Max Module Tier: %s"
+    },
+    {
+        "key":"gui.gtceu.me_stocking.auto_pull.info",
+        "original":"Auto-Pull will automatically stock the first 16 items or fluids in the ME system."
     },
     {
         "key":"gui.gtceu.module_slot.tiered",
@@ -12566,14 +12626,6 @@
     {
         "key":"machine.gtceu.large_material_press",
         "original":"Large Material Press"
-    },
-    {
-        "key":"machine.gtceu.large_miner.chunk_mode",
-        "original":"Chunk Mode"
-    },
-    {
-        "key":"machine.gtceu.large_miner.silk_touch",
-        "original":"Silk Touch Mode"
     },
     {
         "key":"machine.gtceu.large_mixer",

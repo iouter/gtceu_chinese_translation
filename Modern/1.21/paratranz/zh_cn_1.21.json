@@ -1,211 +1,207 @@
 [
     {
-        "key":"argument.medical_condition.id.invalid",
-        "original":"Unknown medical condition %s"
+        "key":"block.gtceu.assembly_line_grating",
+        "original":"Assembly Line Grating"
     },
     {
-        "key":"bedrock_fluid.gtceu.heavy_oil_deposit",
-        "original":"Heavy Oil Deposit"
+        "key":"block.gtceu.bronze_gearbox",
+        "original":"Bronze Gearbox"
     },
     {
-        "key":"bedrock_fluid.gtceu.lava_deposit",
-        "original":"Lava Deposit"
+        "key":"block.gtceu.clean_machine_casing",
+        "original":"Clean Machine Casing"
     },
     {
-        "key":"bedrock_fluid.gtceu.light_oil_deposit",
-        "original":"Light Oil Deposit"
+        "key":"block.gtceu.frostproof_machine_casing",
+        "original":"Frostproof Machine Casing"
     },
     {
-        "key":"bedrock_fluid.gtceu.natural_gas_deposit",
-        "original":"Natural Gas Deposit"
+        "key":"block.gtceu.heatproof_machine_casing",
+        "original":"Heatproof Machine Casing"
     },
     {
-        "key":"bedrock_fluid.gtceu.nether_natural_gas_deposit",
-        "original":"Nether Natural Gas Deposit"
+        "key":"block.gtceu.inert_machine_casing",
+        "original":"Inert Machine Casing"
     },
     {
-        "key":"bedrock_fluid.gtceu.oil_deposit",
-        "original":"Oil Deposit"
+        "key":"block.gtceu.large_scale_assembler_casing",
+        "original":"Large Scale Assembler Casing"
     },
     {
-        "key":"bedrock_fluid.gtceu.raw_oil_deposit",
-        "original":"Raw Oil Deposit"
-    },
-    {
-        "key":"bedrock_fluid.gtceu.salt_water_deposit",
-        "original":"Salt Water Deposit"
-    },
-    {
-        "key":"block.gtceu.connected_texture_test",
-        "original":"Connected Texture Test"
-    },
-    {
-        "key":"block.gtceu.ev_wireless_charger",
-        "original":"EV Wireless Charger"
-    },
-    {
-        "key":"block.gtceu.filter_casing.tooltip",
-        "original":"Creates a §aParticle-Free§7 environment"
-    },
-    {
-        "key":"block.gtceu.hv_wireless_charger",
-        "original":"HV Wireless Charger"
-    },
-    {
-        "key":"block.gtceu.iv_wireless_charger",
-        "original":"IV Wireless Charger"
-    },
-    {
-        "key":"block.gtceu.luv_wireless_charger",
-        "original":"LuV Wireless Charger"
-    },
-    {
-        "key":"block.gtceu.lv_wireless_charger",
-        "original":"LV Wireless Charger"
-    },
-    {
-        "key":"block.gtceu.mv_wireless_charger",
-        "original":"MV Wireless Charger"
-    },
-    {
-        "key":"block.gtceu.opv_wireless_charger",
-        "original":"OpV Wireless Charger"
+        "key":"block.gtceu.laser_safe_engraving_casing",
+        "original":"Laser Safe Engraving Casing"
     },
     {
         "key":"block.gtceu.palladium_substation_casing",
         "original":"Palladium Substation Casing"
     },
     {
-        "key":"block.gtceu.rotary_hearth_furnace",
-        "original":"Rotary Hearth Furnace"
+        "key":"block.gtceu.ptfe_pipe_casing",
+        "original":"Ptfe Pipe Casing"
     },
     {
-        "key":"block.gtceu.sterilizing_filter_casing.tooltip",
-        "original":"Creates a §aSterilized§7 environment"
+        "key":"block.gtceu.reaction_safe_mixing_casing",
+        "original":"Reaction Safe Mixing Casing"
     },
     {
-        "key":"block.gtceu.surface_rock",
-        "original":"%s Surface Rock"
+        "key":"block.gtceu.robust_machine_casing",
+        "original":"Robust Machine Casing"
     },
     {
-        "key":"block.gtceu.uev_wireless_charger",
-        "original":"UEV Wireless Charger"
+        "key":"block.gtceu.stable_machine_casing",
+        "original":"Stable Machine Casing"
     },
     {
-        "key":"block.gtceu.uhv_wireless_charger",
-        "original":"UHV Wireless Charger"
+        "key":"block.gtceu.stainless_steel_gearbox",
+        "original":"Stainless Steel Gearbox"
     },
     {
-        "key":"block.gtceu.uiv_wireless_charger",
-        "original":"UIV Wireless Charger"
+        "key":"block.gtceu.stainless_steel_turbine_casing",
+        "original":"Stainless Steel Turbine Casing"
     },
     {
-        "key":"block.gtceu.uv_wireless_charger",
-        "original":"UV Wireless Charger"
+        "key":"block.gtceu.steel_gearbox",
+        "original":"Steel Gearbox"
     },
     {
-        "key":"block.gtceu.uxv_wireless_charger",
-        "original":"UXV Wireless Charger"
+        "key":"block.gtceu.steel_turbine_casing",
+        "original":"Steel Turbine Casing"
     },
     {
-        "key":"block.gtceu.wire_coil.tooltip_energy_smelter",
-        "original":"  §aEnergy Usage: §f%s EU/t §8per recipe"
+        "key":"block.gtceu.sturdy_machine_casing",
+        "original":"Sturdy Machine Casing"
     },
     {
-        "key":"block.gtceu.zpm_wireless_charger",
-        "original":"ZPM Wireless Charger"
+        "key":"block.gtceu.titanium_gearbox",
+        "original":"Titanium Gearbox"
+    },
+    {
+        "key":"block.gtceu.tungstensteel_gearbox",
+        "original":"Tungstensteel Gearbox"
+    },
+    {
+        "key":"block.gtceu.vibration_safe_casing",
+        "original":"Vibration Safe Casing"
+    },
+    {
+        "key":"block.gtceu.yellow_stripes_block_a",
+        "original":"Yellow Stripes Block A"
+    },
+    {
+        "key":"block.gtceu.yellow_stripes_block_b",
+        "original":"Yellow Stripes Block B"
     },
     {
         "key":"config.gtceu.option.blurSampleStep",
         "original":"blurSampleStep"
     },
     {
-        "key":"config.gtceu.option.enableOreFortune",
-        "original":"enableOreFortune"
-    },
-    {
         "key":"config.screen.gtceu",
         "original":"GTCEu Configuration"
     },
     {
-        "key":"gtceu.machine.data_access_hatch.missing_research",
-        "original":"Missing Research Data!"
+        "key":"gui.gtceu.machine.creative_computation.max_usage",
+        "original":"Max CWU/tick: %s"
     },
     {
-        "key":"gtceu.machine.wireless_charger.enter_range",
-        "original":"§aYou have entered wireless charging range"
+        "key":"gui.gtceu.machine.fisher.fisher_mode.0",
+        "original":"Toggle junk items"
     },
     {
-        "key":"gtceu.machine.wireless_charger.left_range",
-        "original":"§cYou have left wireless charging range"
+        "key":"gui.gtceu.machine.fisher.fisher_mode.1",
+        "original":"Having this disabled costs 2 string per operation"
     },
     {
-        "key":"gtceu.machine.wireless_charger.mode.standard",
-        "original":"Standard charging mode: %s block range"
+        "key":"gui.gtceu.machine.large_miner.chunk_mode.disabled.0",
+        "original":"Chunk Mode Disabled: Click to Enable."
     },
     {
-        "key":"gtceu.machine.wireless_charger.mode.turbo",
-        "original":"Turbo charging mode: %s block range"
+        "key":"gui.gtceu.machine.large_miner.chunk_mode.disabled.1",
+        "original":"Switching requires an idle machine."
     },
     {
-        "key":"gtceu.machine.wireless_charger.range.standard",
-        "original":"§7Standard: §7%s §7block range, 1A input, charges each item once per second"
+        "key":"gui.gtceu.machine.large_miner.chunk_mode.enabled.0",
+        "original":"Chunk Mode Enabled: Click to Disable."
     },
     {
-        "key":"gtceu.machine.wireless_charger.range.turbo",
-        "original":"§7Turbo: §7%s §7block range, 4A input, charges each item every 4 ticks"
+        "key":"gui.gtceu.machine.large_miner.chunk_mode.enabled.1",
+        "original":"Switching requires an idle machine."
     },
     {
-        "key":"gtceu.machine.wireless_charger.toggle",
-        "original":"§7Use a screwdriver to switch between standard and turbo mode"
+        "key":"gui.gtceu.machine.large_miner.done",
+        "original":"Done!"
     },
     {
-        "key":"gtceu.machine.wireless_charger.tooltip",
-        "original":"Wirelessly charges EU and FE items carried by you and your team, including equipment."
+        "key":"gui.gtceu.machine.large_miner.invfull",
+        "original":"Inventory Full!"
     },
     {
-        "key":"item.gtceu.huge_pipe_casting_mold.tooltip",
-        "original":"§7Mold for making full Block Pipes"
+        "key":"gui.gtceu.machine.large_miner.needspower",
+        "original":"Needs Power!"
     },
     {
-        "key":"item.gtceu.huge_pipe_extruder_mold.tooltip",
-        "original":"§7Extruder Shape for making full Block Pipes"
+        "key":"gui.gtceu.machine.large_miner.silk_touch.disabled.0",
+        "original":"Silk Touch Disabled: Click to Enable."
     },
     {
-        "key":"item.gtceu.large_pipe_casting_mold.tooltip",
-        "original":"§7Mold for making large Pipes"
+        "key":"gui.gtceu.machine.large_miner.silk_touch.disabled.1",
+        "original":"Switching requires an idle machine."
     },
     {
-        "key":"item.gtceu.large_pipe_extruder_mold.tooltip",
-        "original":"§7Extruder Shape for making large Pipes"
+        "key":"gui.gtceu.machine.large_miner.silk_touch.enabled.0",
+        "original":"Silk Touch Enabled: Click to Disable."
     },
     {
-        "key":"item.gtceu.long_rod_extruder_mold.tooltip",
-        "original":"§7Extruder Shape for making Long Rods"
+        "key":"gui.gtceu.machine.large_miner.silk_touch.enabled.1",
+        "original":"Switching requires an idle machine."
     },
     {
-        "key":"item.gtceu.normal_pipe_casting_mold.tooltip",
-        "original":"§7Mold for making Pipes"
+        "key":"gui.gtceu.machine.large_miner.steam",
+        "original":"Needs Steam!"
     },
     {
-        "key":"item.gtceu.normal_pipe_extruder_mold.tooltip",
-        "original":"§7Extruder Shape for making Pipes"
+        "key":"gui.gtceu.machine.large_miner.working",
+        "original":"Working..."
     },
     {
-        "key":"item.gtceu.small_gear_casting_mold.tooltip",
-        "original":"§7Mold for making small Gears"
+        "key":"gui.gtceu.machine.maintenance.configurable_time",
+        "original":"Time: %fx"
     },
     {
-        "key":"item.gtceu.small_gear_extruder_mold.tooltip",
-        "original":"§7Extruder Shape for making Small Gears"
+        "key":"gui.gtceu.machine.maintenance.configurable_time.changed_description",
+        "original":"Maintenance problems will occur at %fx the normal rate."
     },
     {
-        "key":"item.gtceu.small_pipe_casting_mold.tooltip",
-        "original":"§7Mold for making small Pipes"
+        "key":"gui.gtceu.machine.me.stocking.ticks_per_cycle_tooltip",
+        "original":"Tick Delay between input content update"
     },
     {
-        "key":"item.gtceu.small_pipe_extruder_mold.tooltip",
-        "original":"§7Extruder Shape for making small Pipes"
+        "key":"gui.gtceu.machine.miner.x",
+        "original":"sX: %s, mX: %s"
+    },
+    {
+        "key":"gui.gtceu.machine.miner.y",
+        "original":"sY: %s, mY: %s"
+    },
+    {
+        "key":"gui.gtceu.machine.miner.z",
+        "original":"sZ: %s, mZ: %s"
+    },
+    {
+        "key":"gui.gtceu.machine.pattern_buffer.shared_inventory.desc.1",
+        "original":"Allows powerful automation by storing catalysts"
+    },
+    {
+        "key":"gui.gtceu.machine.pattern_buffer.shared_tank.desc.0",
+        "original":"Shares inserted fluids/gasses/etc. with all patterns within buffer!"
+    },
+    {
+        "key":"item.gtceu.facade_cover.tooltip.0",
+        "original":"Decorative Outfit §fCover§r."
+    },
+    {
+        "key":"item.gtceu.lapotron_crystal",
+        "original":"Laptron Crystal"
     },
     {
         "key":"item.gtceu.smart_item_filter",
@@ -213,31 +209,15 @@
     },
     {
         "key":"item.gtceu.smart_item_filter.tooltip.0",
-        "original":"§7Filters §fItem§7 I/O with §fMachine Recipes§7 as §fCover§7."
+        "original":"Filters §fItem§r I/O with §fMachine Recipes§r as §fCover§r."
     },
     {
         "key":"item.gtceu.smart_item_filter.tooltip.1",
-        "original":"Can be used as a §fConveyor Module§7 and §fRobotic Arm§7 upgrade."
-    },
-    {
-        "key":"item.gtceu.terminal.tooltip",
-        "original":"Shift + R-Click on a controller to automatically build the multiblock"
-    },
-    {
-        "key":"item.gtceu.tiny_pipe_casting_mold.tooltip",
-        "original":"§7Mold for making tiny Pipes"
-    },
-    {
-        "key":"item.gtceu.tiny_pipe_extruder_mold.tooltip",
-        "original":"§7Extruder Shape for making tiny Pipes"
+        "original":"Can be used as a §fConveyor Module§r and §fRobotic Arm§r upgrade."
     },
     {
         "key":"item.gtceu.tool.lv_buzzsaw",
-        "original":"Lv Buzzsaw"
-    },
-    {
-        "key":"item.gtceu.tool.tooltip.innate_enchantments",
-        "original":"§5Innate Enchantments:"
+        "original":"%s Buzzsaw (LV)"
     },
     {
         "key":"itemGroup.gtceu.decoration",
@@ -272,12 +252,24 @@
         "original":"GTCEu Tools"
     },
     {
-        "key":"material.gtceu.cooperite",
-        "original":"Cooperite"
+        "key":"machine.gtceu.connected_texture_test",
+        "original":"Connected Texture Test"
     },
     {
-        "key":"material.gtceu.fullers_earth",
-        "original":"Fullers Earth"
+        "key":"machine.gtceu.large_miner.chunk_mode",
+        "original":"Chunk Mode"
+    },
+    {
+        "key":"machine.gtceu.large_miner.silk_touch",
+        "original":"Silk Touch Mode"
+    },
+    {
+        "key":"machine.gtceu.rotary_hearth_furnace",
+        "original":"Rotary Hearth Furnace"
+    },
+    {
+        "key":"material.gtceu.cooperite",
+        "original":"Cooperite"
     },
     {
         "key":"material.gtceu.hastelloy_c_276",
@@ -476,903 +468,11 @@
         "original":"Zeron 100"
     },
     {
-        "key":"medical_condition.gtceu.arsenicosis",
-        "original":"Arsenicosis"
-    },
-    {
-        "key":"medical_condition.gtceu.asbestosis",
-        "original":"Asbestosis"
-    },
-    {
-        "key":"medical_condition.gtceu.carbon_monoxide_poisoning",
-        "original":"Carbon Monoxide Poisoning"
-    },
-    {
-        "key":"medical_condition.gtceu.carcinogen",
-        "original":"Carcinogenic"
-    },
-    {
-        "key":"medical_condition.gtceu.carcinogen.affected",
-        "original":"Cancer"
-    },
-    {
-        "key":"medical_condition.gtceu.chemical_burns",
-        "original":"Chemical Burns"
-    },
-    {
-        "key":"medical_condition.gtceu.irritant",
-        "original":"Irritant"
-    },
-    {
-        "key":"medical_condition.gtceu.irritant.affected",
-        "original":"Irritation"
-    },
-    {
-        "key":"medical_condition.gtceu.methanol_poisoning",
-        "original":"Methanol Poisoning"
-    },
-    {
-        "key":"medical_condition.gtceu.nausea",
-        "original":"Nauseating"
-    },
-    {
-        "key":"medical_condition.gtceu.nausea.affected",
-        "original":"Nausea"
-    },
-    {
-        "key":"medical_condition.gtceu.none",
-        "original":"Not Dangerous"
-    },
-    {
-        "key":"medical_condition.gtceu.none.affected",
-        "original":"Nothing?"
-    },
-    {
-        "key":"medical_condition.gtceu.poison",
-        "original":"Poisonous"
-    },
-    {
-        "key":"medical_condition.gtceu.poison.affected",
-        "original":"Poisoning"
-    },
-    {
-        "key":"medical_condition.gtceu.weak_poison",
-        "original":"Weakly Poisonous"
-    },
-    {
-        "key":"medical_condition.gtceu.weak_poison.affected",
-        "original":"Minor poisoning"
-    },
-    {
-        "key":"ore_vein.gtceu.apatite",
-        "original":"Apatite"
-    },
-    {
-        "key":"ore_vein.gtceu.banded_iron",
-        "original":"Banded Iron"
-    },
-    {
-        "key":"ore_vein.gtceu.beryllium",
-        "original":"Beryllium"
-    },
-    {
-        "key":"ore_vein.gtceu.cassiterite",
-        "original":"Cassiterite"
-    },
-    {
-        "key":"ore_vein.gtceu.certus_quartz",
-        "original":"Certus Quartz"
-    },
-    {
-        "key":"ore_vein.gtceu.coal",
-        "original":"Coal"
-    },
-    {
-        "key":"ore_vein.gtceu.copper",
-        "original":"Copper"
-    },
-    {
-        "key":"ore_vein.gtceu.copper_tin",
-        "original":"Copper Tin"
-    },
-    {
-        "key":"ore_vein.gtceu.diamond",
-        "original":"Diamond"
-    },
-    {
-        "key":"ore_vein.gtceu.end_bauxite",
-        "original":"End Bauxite"
-    },
-    {
-        "key":"ore_vein.gtceu.end_magnetite",
-        "original":"End Magnetite"
-    },
-    {
-        "key":"ore_vein.gtceu.galena",
-        "original":"Galena"
-    },
-    {
-        "key":"ore_vein.gtceu.garnet",
-        "original":"Garnet"
-    },
-    {
-        "key":"ore_vein.gtceu.garnet_tin",
-        "original":"Garnet Tin"
-    },
-    {
-        "key":"ore_vein.gtceu.iron",
-        "original":"Iron"
-    },
-    {
-        "key":"ore_vein.gtceu.lapis",
-        "original":"Lapis"
-    },
-    {
-        "key":"ore_vein.gtceu.lubricant",
-        "original":"Lubricant"
-    },
-    {
-        "key":"ore_vein.gtceu.magnetite",
-        "original":"Magnetite"
-    },
-    {
-        "key":"ore_vein.gtceu.manganese",
-        "original":"Manganese"
-    },
-    {
-        "key":"ore_vein.gtceu.mica",
-        "original":"Mica"
-    },
-    {
-        "key":"ore_vein.gtceu.mineral_sand",
-        "original":"Mineral Sand"
-    },
-    {
-        "key":"ore_vein.gtceu.molybdenum",
-        "original":"Molybdenum"
-    },
-    {
-        "key":"ore_vein.gtceu.monazite",
-        "original":"Monazite"
-    },
-    {
-        "key":"ore_vein.gtceu.naquadah",
-        "original":"Naquadah"
-    },
-    {
-        "key":"ore_vein.gtceu.nether_manganese",
-        "original":"Nether Manganese"
-    },
-    {
-        "key":"ore_vein.gtceu.nether_quartz",
-        "original":"Nether Quartz"
-    },
-    {
-        "key":"ore_vein.gtceu.nether_redstone",
-        "original":"Nether Redstone"
-    },
-    {
-        "key":"ore_vein.gtceu.nickel",
-        "original":"Nickel"
-    },
-    {
-        "key":"ore_vein.gtceu.oilsands",
-        "original":"Oilsands"
-    },
-    {
-        "key":"ore_vein.gtceu.olivine",
-        "original":"Olivine"
-    },
-    {
-        "key":"ore_vein.gtceu.pitchblende",
-        "original":"Pitchblende"
-    },
-    {
-        "key":"ore_vein.gtceu.redstone",
-        "original":"Redstone"
-    },
-    {
-        "key":"ore_vein.gtceu.saltpeter",
-        "original":"Saltpeter"
-    },
-    {
-        "key":"ore_vein.gtceu.salts",
-        "original":"Salts"
-    },
-    {
-        "key":"ore_vein.gtceu.sapphire",
-        "original":"Sapphire"
-    },
-    {
-        "key":"ore_vein.gtceu.scheelite",
-        "original":"Scheelite"
-    },
-    {
-        "key":"ore_vein.gtceu.sheldonite",
-        "original":"Sheldonite"
-    },
-    {
-        "key":"ore_vein.gtceu.sulfur",
-        "original":"Sulfur"
-    },
-    {
-        "key":"ore_vein.gtceu.tetrahedrite",
-        "original":"Tetrahedrite"
-    },
-    {
-        "key":"ore_vein.gtceu.topaz",
-        "original":"Topaz"
-    },
-    {
-        "key":"recipe_capability.gtceu.block_state",
-        "original":"Block State"
-    },
-    {
-        "key":"recipe_capability.gtceu.cwu",
-        "original":"Computation Work Units"
-    },
-    {
-        "key":"recipe_capability.gtceu.eu",
-        "original":"GTCEu Energy"
-    },
-    {
-        "key":"recipe_capability.gtceu.fluid",
-        "original":"Fluid"
-    },
-    {
-        "key":"recipe_capability.gtceu.item",
-        "original":"Item"
-    },
-    {
-        "key":"recipe_type.gtceu.air_scrubber",
-        "original":"Air Scrubber"
-    },
-    {
-        "key":"recipe_type.gtceu.alloy_blast_smelter",
-        "original":"Alloy Blast Smelter"
-    },
-    {
-        "key":"recipe_type.gtceu.alloy_smelter",
-        "original":"Alloy Smelter"
-    },
-    {
-        "key":"recipe_type.gtceu.arc_furnace",
-        "original":"Arc Furnace"
-    },
-    {
-        "key":"recipe_type.gtceu.assembler",
-        "original":"Assembler"
-    },
-    {
-        "key":"recipe_type.gtceu.assembly_line",
-        "original":"Assembly Line"
-    },
-    {
-        "key":"recipe_type.gtceu.autoclave",
-        "original":"Autoclave"
-    },
-    {
-        "key":"recipe_type.gtceu.bender",
-        "original":"Bender"
-    },
-    {
-        "key":"recipe_type.gtceu.brewery",
-        "original":"Brewery"
-    },
-    {
-        "key":"recipe_type.gtceu.canner",
-        "original":"Canner"
-    },
-    {
-        "key":"recipe_type.gtceu.centrifuge",
-        "original":"Centrifuge"
-    },
-    {
-        "key":"recipe_type.gtceu.chemical_bath",
-        "original":"Chemical Bath"
-    },
-    {
-        "key":"recipe_type.gtceu.chemical_reactor",
-        "original":"Chemical Reactor"
-    },
-    {
-        "key":"recipe_type.gtceu.circuit_assembler",
-        "original":"Circuit Assembler"
-    },
-    {
-        "key":"recipe_type.gtceu.coke_oven",
-        "original":"Coke Oven"
-    },
-    {
-        "key":"recipe_type.gtceu.combustion_generator",
-        "original":"Combustion Generator"
-    },
-    {
-        "key":"recipe_type.gtceu.compressor",
-        "original":"Compressor"
-    },
-    {
-        "key":"recipe_type.gtceu.cracker",
-        "original":"Cracker"
-    },
-    {
-        "key":"recipe_type.gtceu.cutter",
-        "original":"Cutter"
-    },
-    {
-        "key":"recipe_type.gtceu.distillation_tower",
-        "original":"Distillation Tower"
-    },
-    {
-        "key":"recipe_type.gtceu.distillery",
-        "original":"Distillery"
-    },
-    {
-        "key":"recipe_type.gtceu.dummy",
-        "original":"Dummy"
-    },
-    {
-        "key":"recipe_type.gtceu.electric_blast_furnace",
-        "original":"Electric Blast Furnace"
-    },
-    {
-        "key":"recipe_type.gtceu.electric_furnace",
-        "original":"Electric Furnace"
-    },
-    {
-        "key":"recipe_type.gtceu.electrolyzer",
-        "original":"Electrolyzer"
-    },
-    {
-        "key":"recipe_type.gtceu.electromagnetic_separator",
-        "original":"Electromagnetic Separator"
-    },
-    {
-        "key":"recipe_type.gtceu.extractor",
-        "original":"Extractor"
-    },
-    {
-        "key":"recipe_type.gtceu.extruder",
-        "original":"Extruder"
-    },
-    {
-        "key":"recipe_type.gtceu.fermenter",
-        "original":"Fermenter"
-    },
-    {
-        "key":"recipe_type.gtceu.fluid_heater",
-        "original":"Fluid Heater"
-    },
-    {
-        "key":"recipe_type.gtceu.fluid_solidifier",
-        "original":"Fluid Solidifier"
-    },
-    {
-        "key":"recipe_type.gtceu.forge_hammer",
-        "original":"Forge Hammer"
-    },
-    {
-        "key":"recipe_type.gtceu.forming_press",
-        "original":"Forming Press"
-    },
-    {
-        "key":"recipe_type.gtceu.fusion_reactor",
-        "original":"Fusion Reactor"
-    },
-    {
-        "key":"recipe_type.gtceu.gas_collector",
-        "original":"Gas Collector"
-    },
-    {
-        "key":"recipe_type.gtceu.gas_turbine",
-        "original":"Gas Turbine"
-    },
-    {
-        "key":"recipe_type.gtceu.implosion_compressor",
-        "original":"Implosion Compressor"
-    },
-    {
-        "key":"recipe_type.gtceu.large_boiler",
-        "original":"Large Boiler"
-    },
-    {
-        "key":"recipe_type.gtceu.large_chemical_reactor",
-        "original":"Large Chemical Reactor"
-    },
-    {
-        "key":"recipe_type.gtceu.laser_engraver",
-        "original":"Laser Engraver"
-    },
-    {
-        "key":"recipe_type.gtceu.lathe",
-        "original":"Lathe"
-    },
-    {
-        "key":"recipe_type.gtceu.macerator",
-        "original":"Macerator"
-    },
-    {
-        "key":"recipe_type.gtceu.mixer",
-        "original":"Mixer"
-    },
-    {
-        "key":"recipe_type.gtceu.ore_washer",
-        "original":"Ore Washer"
-    },
-    {
-        "key":"recipe_type.gtceu.packer",
-        "original":"Packer"
-    },
-    {
-        "key":"recipe_type.gtceu.plasma_generator",
-        "original":"Plasma Generator"
-    },
-    {
-        "key":"recipe_type.gtceu.polarizer",
-        "original":"Polarizer"
-    },
-    {
-        "key":"recipe_type.gtceu.primitive_blast_furnace",
-        "original":"Primitive Blast Furnace"
-    },
-    {
-        "key":"recipe_type.gtceu.pyrolyse_oven",
-        "original":"Pyrolyse Oven"
-    },
-    {
-        "key":"recipe_type.gtceu.research_station",
-        "original":"Research Station"
-    },
-    {
-        "key":"recipe_type.gtceu.rock_breaker",
-        "original":"Rock Breaker"
-    },
-    {
-        "key":"recipe_type.gtceu.scanner",
-        "original":"Scanner"
-    },
-    {
-        "key":"recipe_type.gtceu.sifter",
-        "original":"Sifter"
-    },
-    {
-        "key":"recipe_type.gtceu.spooling",
-        "original":"Spooling"
-    },
-    {
-        "key":"recipe_type.gtceu.steam_boiler",
-        "original":"Steam Boiler"
-    },
-    {
-        "key":"recipe_type.gtceu.steam_turbine",
-        "original":"Steam Turbine"
-    },
-    {
-        "key":"recipe_type.gtceu.thermal_centrifuge",
-        "original":"Thermal Centrifuge"
-    },
-    {
-        "key":"recipe_type.gtceu.vacuum_freezer",
-        "original":"Vacuum Freezer"
-    },
-    {
-        "key":"recipe_type.gtceu.welder",
-        "original":"Welder"
-    },
-    {
-        "key":"recipe_type.gtceu.wiremill",
-        "original":"Wiremill"
-    },
-    {
-        "key":"tag_prefix.gtceu.andesite",
-        "original":"Andesite %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.basalt",
-        "original":"Basalt %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.blackstone",
-        "original":"Blackstone %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.block",
-        "original":"Block of %s"
-    },
-    {
-        "key":"tag_prefix.gtceu.bolt",
-        "original":"%s Bolt"
-    },
-    {
         "key":"tag_prefix.gtceu.buzzsaw_blade",
         "original":"%s Buzzsaw Blade"
     },
     {
-        "key":"tag_prefix.gtceu.cable_gt_double",
-        "original":"2x %s Cable"
-    },
-    {
-        "key":"tag_prefix.gtceu.cable_gt_hex",
-        "original":"16x %s Cable"
-    },
-    {
-        "key":"tag_prefix.gtceu.cable_gt_octal",
-        "original":"8x %s Cable"
-    },
-    {
-        "key":"tag_prefix.gtceu.cable_gt_quadruple",
-        "original":"4x %s Cable"
-    },
-    {
-        "key":"tag_prefix.gtceu.cable_gt_single",
-        "original":"1x %s Cable"
-    },
-    {
-        "key":"tag_prefix.gtceu.chainsaw_head",
-        "original":"%s Chainsaw Head"
-    },
-    {
-        "key":"tag_prefix.gtceu.chipped_gem",
-        "original":"Chipped %s"
-    },
-    {
-        "key":"tag_prefix.gtceu.crushed_ore",
-        "original":"Crushed %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.deepslate",
-        "original":"Deepslate %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.dense_plate",
-        "original":"Dense %s Plate"
-    },
-    {
-        "key":"tag_prefix.gtceu.dense_plate.polymer",
-        "original":"Dense %s Sheet"
-    },
-    {
-        "key":"tag_prefix.gtceu.diorite",
-        "original":"Diorite %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.door",
-        "original":"%s Door"
-    },
-    {
-        "key":"tag_prefix.gtceu.double_plate",
-        "original":"Double %s Plate"
-    },
-    {
-        "key":"tag_prefix.gtceu.double_plate.polymer",
-        "original":"Double %s Sheet"
-    },
-    {
-        "key":"tag_prefix.gtceu.drill_head",
-        "original":"%s Drill Head"
-    },
-    {
-        "key":"tag_prefix.gtceu.dust",
-        "original":"%s Dust"
-    },
-    {
-        "key":"tag_prefix.gtceu.dust.polymer",
-        "original":"%s Pulp"
-    },
-    {
-        "key":"tag_prefix.gtceu.dye",
-        "original":"%s Dye"
-    },
-    {
-        "key":"tag_prefix.gtceu.endstone",
-        "original":"End %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.exquisite_gem",
-        "original":"Exquisite %s"
-    },
-    {
-        "key":"tag_prefix.gtceu.fence",
-        "original":"%s Fence"
-    },
-    {
-        "key":"tag_prefix.gtceu.fence_gate",
-        "original":"%s Fence Gate"
-    },
-    {
-        "key":"tag_prefix.gtceu.fine_wire",
-        "original":"Fine %s Wire"
-    },
-    {
-        "key":"tag_prefix.gtceu.flawed_gem",
-        "original":"Flawed %s"
-    },
-    {
-        "key":"tag_prefix.gtceu.flawless_gem",
-        "original":"Flawless %s"
-    },
-    {
-        "key":"tag_prefix.gtceu.foil",
-        "original":"%s Foil"
-    },
-    {
-        "key":"tag_prefix.gtceu.foil.polymer",
-        "original":"Thin %s Sheet"
-    },
-    {
-        "key":"tag_prefix.gtceu.frame",
-        "original":"%s Frame"
-    },
-    {
-        "key":"tag_prefix.gtceu.gear",
-        "original":"%s Gear"
-    },
-    {
-        "key":"tag_prefix.gtceu.gem",
-        "original":"%s"
-    },
-    {
-        "key":"tag_prefix.gtceu.granite",
-        "original":"Granite %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.gravel",
-        "original":"Gravel %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.hot_ingot",
-        "original":"Hot %s Ingot"
-    },
-    {
-        "key":"tag_prefix.gtceu.impure_dust",
-        "original":"Impure Pile of %s Dust"
-    },
-    {
-        "key":"tag_prefix.gtceu.ingot",
-        "original":"%s Ingot"
-    },
-    {
-        "key":"tag_prefix.gtceu.ingot.polymer",
-        "original":"%s Ingot"
-    },
-    {
-        "key":"tag_prefix.gtceu.lens",
-        "original":"%s Lens"
-    },
-    {
-        "key":"tag_prefix.gtceu.log",
-        "original":"%s Log"
-    },
-    {
-        "key":"tag_prefix.gtceu.long_rod",
-        "original":"Long %s Rod"
-    },
-    {
-        "key":"tag_prefix.gtceu.marble",
-        "original":"Marble %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.netherrack",
-        "original":"Nether %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.nugget",
-        "original":"%s Nugget"
-    },
-    {
-        "key":"tag_prefix.gtceu.nugget.polymer",
-        "original":"%s Chip"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_huge_fluid",
-        "original":"Huge %s Fluid Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_huge_item",
-        "original":"Huge %s Item Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_huge_restrictive",
-        "original":"Huge Restrictive %s Item Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_large_fluid",
-        "original":"Large %s Fluid Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_large_item",
-        "original":"Large %s Item Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_large_restrictive",
-        "original":"Large Restrictive %s Item Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_nonuple_fluid",
-        "original":"Nonuple %s Fluid Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_normal_fluid",
-        "original":"Normal %s Fluid Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_normal_item",
-        "original":"Normal %s Item Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_normal_restrictive",
-        "original":"Normal Restrictive %s Item Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_quadruple_fluid",
-        "original":"Quadruple %s Fluid Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_small_fluid",
-        "original":"Small %s Fluid Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_small_item",
-        "original":"Small %s Item Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_small_restrictive",
-        "original":"Small Restrictive %s Item Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.pipe_tiny_fluid",
-        "original":"Tiny %s Fluid Pipe"
-    },
-    {
-        "key":"tag_prefix.gtceu.planks",
-        "original":"%s Planks"
-    },
-    {
-        "key":"tag_prefix.gtceu.plate",
-        "original":"%s Plate"
-    },
-    {
-        "key":"tag_prefix.gtceu.plate.polymer",
-        "original":"%s Sheet"
-    },
-    {
-        "key":"tag_prefix.gtceu.pure_dust",
-        "original":"Purified Pile of %s Dust"
-    },
-    {
-        "key":"tag_prefix.gtceu.purified_ore",
-        "original":"Purified %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.raw",
-        "original":"Raw %s"
-    },
-    {
-        "key":"tag_prefix.gtceu.raw_ore_block",
-        "original":"Block of Raw %s"
-    },
-    {
-        "key":"tag_prefix.gtceu.red_granite",
-        "original":"Red Granite %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.red_sand",
-        "original":"Red Sand %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.refined_ore",
-        "original":"Refined %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.ring",
-        "original":"%s Ring"
-    },
-    {
-        "key":"tag_prefix.gtceu.rock",
-        "original":"%s"
-    },
-    {
-        "key":"tag_prefix.gtceu.rod",
-        "original":"%s Rod"
-    },
-    {
-        "key":"tag_prefix.gtceu.rotor",
-        "original":"%s Rotor"
-    },
-    {
-        "key":"tag_prefix.gtceu.round",
-        "original":"%s Round"
-    },
-    {
-        "key":"tag_prefix.gtceu.sand",
-        "original":"Sand %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.screw",
-        "original":"%s Screw"
-    },
-    {
-        "key":"tag_prefix.gtceu.screwdriver_tip",
-        "original":"%s Screwdriver Tip"
-    },
-    {
-        "key":"tag_prefix.gtceu.slab",
-        "original":"%s Slab"
-    },
-    {
-        "key":"tag_prefix.gtceu.small_dust",
-        "original":"Small Pile of %s Dust"
-    },
-    {
-        "key":"tag_prefix.gtceu.small_dust.polymer",
-        "original":"Small Pile of %s Pulp"
-    },
-    {
-        "key":"tag_prefix.gtceu.small_gear",
-        "original":"Small %s Gear"
-    },
-    {
-        "key":"tag_prefix.gtceu.small_spring",
-        "original":"Small %s Spring"
-    },
-    {
-        "key":"tag_prefix.gtceu.spring",
-        "original":"%s Spring"
-    },
-    {
-        "key":"tag_prefix.gtceu.stairs",
-        "original":"%s Stairs"
-    },
-    {
-        "key":"tag_prefix.gtceu.stone",
-        "original":"%s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.surface_rock",
-        "original":"%s Surface Rock"
-    },
-    {
-        "key":"tag_prefix.gtceu.tiny_dust",
-        "original":"Tiny Pile of %s Dust"
-    },
-    {
-        "key":"tag_prefix.gtceu.tiny_dust.polymer",
-        "original":"Tiny Pile of %s Pulp"
-    },
-    {
-        "key":"tag_prefix.gtceu.tuff",
-        "original":"Tuff %s Ore"
-    },
-    {
-        "key":"tag_prefix.gtceu.turbine_blade",
-        "original":"%s Turbine Blade"
-    },
-    {
-        "key":"tag_prefix.gtceu.wire_cutter_head",
-        "original":"%s Wire Cutter Head"
-    },
-    {
-        "key":"tag_prefix.gtceu.wire_gt_double",
-        "original":"2x %s Wire"
-    },
-    {
-        "key":"tag_prefix.gtceu.wire_gt_hex",
-        "original":"16x %s Wire"
-    },
-    {
-        "key":"tag_prefix.gtceu.wire_gt_octal",
-        "original":"8x %s Wire"
-    },
-    {
-        "key":"tag_prefix.gtceu.wire_gt_quadruple",
-        "original":"4x %s Wire"
-    },
-    {
-        "key":"tag_prefix.gtceu.wire_gt_single",
-        "original":"1x %s Wire"
-    },
-    {
-        "key":"tag_prefix.gtceu.wrench_tip",
-        "original":"%s Wrench Tip"
+        "key":"tooltip.gtceu.player_bind.unknown",
+        "original":"Bound to unknown player."
     }
 ]
