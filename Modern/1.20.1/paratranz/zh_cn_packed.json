@@ -1,21 +1,5 @@
 [
     {
-        "key":"antidote.gtceu.description",
-        "original":"§aAntidote §7Hold Shift to show details"
-    },
-    {
-        "key":"antidote.gtceu.description.effect_removed",
-        "original":"Removes %s%% of current conditions' effects"
-    },
-    {
-        "key":"antidote.gtceu.description.effect_removed.all",
-        "original":"Removes all of current conditions' effects"
-    },
-    {
-        "key":"antidote.gtceu.description_shift",
-        "original":"§aCures these conditions:"
-    },
-    {
         "key":"armor.gtceu.hud.disabled",
         "original":"§cOFF"
     },
@@ -3456,6 +3440,34 @@
         "original":"Potion"
     },
     {
+        "key":"gtceu.material.fluid_property.acid",
+        "original":"Acidic! Handle with care!"
+    },
+    {
+        "key":"gtceu.material.fluid_property.cryogenic",
+        "original":"Cryogenic! Handle with care!"
+    },
+    {
+        "key":"gtceu.material.fluid_property.temperature",
+        "original":"Temperature: %s"
+    },
+    {
+        "key":"gtceu.material.fluid_requires_metal_freezing",
+        "original":"Requires metal freezing"
+    },
+    {
+        "key":"gtceu.material.fluid_state.gas",
+        "original":"State: Gaseous"
+    },
+    {
+        "key":"gtceu.material.fluid_state.liquid",
+        "original":"State: Liquid"
+    },
+    {
+        "key":"gtceu.material.fluid_state.plasma",
+        "original":"State: Plasma"
+    },
+    {
         "key":"gui.gtceu.armor_config.boots",
         "original":"Boots"
     },
@@ -3605,7 +3617,7 @@
     },
     {
         "key":"gui.gtceu.autobuild.unplaced_blocks",
-        "original":"Could not place some blocks. Obstructions are highlighted in-world."
+        "original":"Could not place some blocks. Obstructions are highlighted in the world."
     },
     {
         "key":"gui.gtceu.circuit_settings",
@@ -5116,16 +5128,16 @@
         "original":"Working..."
     },
     {
-        "key":"gui.gtceu.machine.muffler.recovery_chance",
-        "original":"§bRecovery Chance: §f%s%%"
-    },
-    {
-        "key":"gui.gtceu.machine.muffler_obstructed",
+        "key":"gui.gtceu.machine.muffler.obstructed",
         "original":"Muffler Hatch is Obstructed!"
     },
     {
-        "key":"gui.gtceu.machine.muffler_obstructed.tooltip",
+        "key":"gui.gtceu.machine.muffler.obstructed.tooltip",
         "original":"Muffler Hatch must have a block of airspace in front of it."
+    },
+    {
+        "key":"gui.gtceu.machine.muffler.recovery_chance",
+        "original":"§bRecovery Chance: §f%s%%"
     },
     {
         "key":"gui.gtceu.machine.multi_smelter.description",
@@ -5366,6 +5378,14 @@
     {
         "key":"gui.gtceu.multi_preview.clear_preferences",
         "original":"Clear Preferences"
+    },
+    {
+        "key":"gui.gtceu.multiblock.part_sharing.disabled",
+        "original":"Multiblock Sharing §4Disabled"
+    },
+    {
+        "key":"gui.gtceu.multiblock.part_sharing.enabled",
+        "original":"Multiblock Sharing §aEnabled"
     },
     {
         "key":"gui.gtceu.multiblock_highlight_error",
@@ -6026,6 +6046,22 @@
     {
         "key":"item.gtceu.aluminium_fluid_cell",
         "original":"%s Aluminium Cell"
+    },
+    {
+        "key":"item.gtceu.antidote.description",
+        "original":"§aAntidote §7Hold Shift to show details"
+    },
+    {
+        "key":"item.gtceu.antidote.description.effect_removed",
+        "original":"Removes %s%% of current conditions' effects"
+    },
+    {
+        "key":"item.gtceu.antidote.description.effect_removed.all",
+        "original":"Removes all of current conditions' effects"
+    },
+    {
+        "key":"item.gtceu.antidote.description_shift",
+        "original":"§aCures these conditions:"
     },
     {
         "key":"item.gtceu.anvil_casting_mold",
@@ -6721,7 +6757,7 @@
     },
     {
         "key":"item.gtceu.chipped_glass_gem",
-        "original":"Chipped Glass Gem"
+        "original":"Chipped Glass Crystal"
     },
     {
         "key":"item.gtceu.chipped_sugar_gem",
@@ -7145,7 +7181,7 @@
     },
     {
         "key":"item.gtceu.exquisite_glass_gem",
-        "original":"Exquisite Glass Gem"
+        "original":"Exquisite Glass Crystal"
     },
     {
         "key":"item.gtceu.facade_cover",
@@ -7197,15 +7233,15 @@
     },
     {
         "key":"item.gtceu.flawed_glass_gem",
-        "original":"Flawed Glass Gem"
+        "original":"Flawed Glass Crystal"
     },
     {
         "key":"item.gtceu.flawed_sugar_gem",
-        "original":"Small Sugar Cubes"
+        "original":"Small Sugar Cube"
     },
     {
         "key":"item.gtceu.flawless_glass_gem",
-        "original":"Flawless Glass Gem"
+        "original":"Flawless Glass Crystal"
     },
     {
         "key":"item.gtceu.fluid_cell",
@@ -7289,7 +7325,7 @@
     },
     {
         "key":"item.gtceu.glass_gem",
-        "original":"Glass Gem"
+        "original":"Glass Crystal"
     },
     {
         "key":"item.gtceu.glass_lens",
@@ -9008,6 +9044,10 @@
         "original":"Small Pile of Bone Meal"
     },
     {
+        "key":"item.gtceu.small_cassiterite_sand_dust",
+        "original":"Small Pile of Cassiterite Sand"
+    },
+    {
         "key":"item.gtceu.small_dark_ash_dust",
         "original":"Small Pile of Dark Ashes"
     },
@@ -9264,6 +9304,10 @@
         "original":"Music Disc"
     },
     {
+        "key":"item.gtceu.sus_record.desc",
+        "original":"sussy!"
+    },
+    {
         "key":"item.gtceu.talc_dust",
         "original":"Talc"
     },
@@ -9306,6 +9350,10 @@
     {
         "key":"item.gtceu.tiny_bone_dust",
         "original":"Tiny Pile of Bone Meal"
+    },
+    {
+        "key":"item.gtceu.tiny_cassiterite_sand_dust",
+        "original":"Tiny Pile of Cassiterite Sand"
     },
     {
         "key":"item.gtceu.tiny_dark_ash_dust",
@@ -19264,34 +19312,6 @@
         "original":"Flint"
     },
     {
-        "key":"material.gtceu.fluid_property.acid",
-        "original":"Acidic! Handle with care!"
-    },
-    {
-        "key":"material.gtceu.fluid_property.cryogenic",
-        "original":"Cryogenic! Handle with care!"
-    },
-    {
-        "key":"material.gtceu.fluid_property.temperature",
-        "original":"Temperature: %s"
-    },
-    {
-        "key":"material.gtceu.fluid_requires_metal_freezing",
-        "original":"Requires metal freezing"
-    },
-    {
-        "key":"material.gtceu.fluid_state.gas",
-        "original":"State: Gaseous"
-    },
-    {
-        "key":"material.gtceu.fluid_state.liquid",
-        "original":"State: Liquid"
-    },
-    {
-        "key":"material.gtceu.fluid_state.plasma",
-        "original":"State: Plasma"
-    },
-    {
         "key":"material.gtceu.fluid_type.gas_generic",
         "original":"%s Gas"
     },
@@ -21446,14 +21466,6 @@
     {
         "key":"multiblock.gtceu.dimensions.1",
         "original":"  §c§lWidth§r: %s, §a§lHeight§r: %s, §9§lDepth§r: %s"
-    },
-    {
-        "key":"multiblock.gtceu.part_sharing.disabled",
-        "original":"Multiblock Sharing §4Disabled"
-    },
-    {
-        "key":"multiblock.gtceu.part_sharing.enabled",
-        "original":"Multiblock Sharing §aEnabled"
     },
     {
         "key":"multiblock.gtceu.pattern.clear_amount",
