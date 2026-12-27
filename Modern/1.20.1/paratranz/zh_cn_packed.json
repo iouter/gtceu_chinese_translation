@@ -1700,6 +1700,46 @@
         "original":"Decrease by %s"
     },
     {
+        "key":"common.gtceu.direction.down",
+        "original":"Down"
+    },
+    {
+        "key":"common.gtceu.direction.east",
+        "original":"East"
+    },
+    {
+        "key":"common.gtceu.direction.north",
+        "original":"North"
+    },
+    {
+        "key":"common.gtceu.direction.relative.back",
+        "original":"Back"
+    },
+    {
+        "key":"common.gtceu.direction.relative.front",
+        "original":"Front"
+    },
+    {
+        "key":"common.gtceu.direction.relative.left",
+        "original":"Left"
+    },
+    {
+        "key":"common.gtceu.direction.relative.right",
+        "original":"Right"
+    },
+    {
+        "key":"common.gtceu.direction.south",
+        "original":"South"
+    },
+    {
+        "key":"common.gtceu.direction.up",
+        "original":"Up"
+    },
+    {
+        "key":"common.gtceu.direction.west",
+        "original":"West"
+    },
+    {
         "key":"common.gtceu.disabled",
         "original":"Disabled"
     },
@@ -5380,6 +5420,26 @@
         "original":"Clear Preferences"
     },
     {
+        "key":"gui.gtceu.multi_preview.constraint_range",
+        "original":"Min: %s, Max: %s"
+    },
+    {
+        "key":"gui.gtceu.multi_preview.display_in_world",
+        "original":"Press to display preview in world."
+    },
+    {
+        "key":"gui.gtceu.multi_preview.flip_structure",
+        "original":"Press to flip structure."
+    },
+    {
+        "key":"gui.gtceu.multi_preview.ignore_preview_count",
+        "original":"Ignore Preview Count"
+    },
+    {
+        "key":"gui.gtceu.multi_preview.layer_selection",
+        "original":"Layer Selection"
+    },
+    {
         "key":"gui.gtceu.multiblock.part_sharing.disabled",
         "original":"Multiblock Sharing §4Disabled"
     },
@@ -5668,20 +5728,84 @@
         "original":"Can parallelize with Parallel Control Hatches."
     },
     {
+        "key":"gui.gtceu.terminal.already_formed",
+        "original":"Multiblock is already formed"
+    },
+    {
         "key":"gui.gtceu.terminal.bound_to_controller",
-        "original":"Bound to multiblock controller at (%s, %s, %s)."
+        "original":"Bound to multiblock controller at (%s in %s)."
     },
     {
         "key":"gui.gtceu.terminal.bound_to_me_network",
-        "original":"Bound to ME network. (%s, %s, %s, %s)"
+        "original":"Bound to ME network. (%s in %s)"
+    },
+    {
+        "key":"gui.gtceu.terminal.build_anyway",
+        "original":"Build Anyway"
+    },
+    {
+        "key":"gui.gtceu.terminal.build_structure",
+        "original":"Build Structure"
+    },
+    {
+        "key":"gui.gtceu.terminal.controller_bound",
+        "original":"Loaded controller information"
+    },
+    {
+        "key":"gui.gtceu.terminal.invalid_target",
+        "original":"Autobuild target not valid"
     },
     {
         "key":"gui.gtceu.terminal.me_network_invalid",
+        "original":"Bound to invalid ME network."
+    },
+    {
+        "key":"gui.gtceu.terminal.me_network_missing",
         "original":"Cannot access ME network."
+    },
+    {
+        "key":"gui.gtceu.terminal.no_controller",
+        "original":"No controller information loaded"
     },
     {
         "key":"gui.gtceu.terminal.not_bound_to_me_network",
         "original":"Terminal is not bound to ME network."
+    },
+    {
+        "key":"gui.gtceu.terminal.out_of_range",
+        "original":"Out of autobuild range"
+    },
+    {
+        "key":"gui.gtceu.terminal_autobuild.already_placed",
+        "original":"Already Placed"
+    },
+    {
+        "key":"gui.gtceu.terminal_autobuild.build_preview",
+        "original":"Building %s at %s"
+    },
+    {
+        "key":"gui.gtceu.terminal_autobuild.cannot_build",
+        "original":"Cannot build full structure."
+    },
+    {
+        "key":"gui.gtceu.terminal_autobuild.in_ae2",
+        "original":"In ME Network"
+    },
+    {
+        "key":"gui.gtceu.terminal_autobuild.in_inventory",
+        "original":"In Inventory"
+    },
+    {
+        "key":"gui.gtceu.terminal_autobuild.missing_blocks",
+        "original":"Missing Blocks"
+    },
+    {
+        "key":"gui.gtceu.terminal_autobuild.obstructed",
+        "original":"Some build positions are obstructed."
+    },
+    {
+        "key":"gui.gtceu.terminal_autobuild.show_obstructed",
+        "original":"Show obstructed positions"
     },
     {
         "key":"gui.gtceu.tool_aoe.columns",

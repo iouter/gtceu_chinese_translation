@@ -1,5 +1,21 @@
 [
     {
+        "key":"antidote.gtceu.description",
+        "original":"§aAntidote §7Hold Shift to show details"
+    },
+    {
+        "key":"antidote.gtceu.description.effect_removed",
+        "original":"Removes %s%% of current conditions' effects"
+    },
+    {
+        "key":"antidote.gtceu.description.effect_removed.all",
+        "original":"Removes all of current conditions' effects"
+    },
+    {
+        "key":"antidote.gtceu.description_shift",
+        "original":"§aCures these conditions:"
+    },
+    {
         "key":"block.gtceu.assembly_line_grating",
         "original":"Assembly Line Grating"
     },
@@ -100,6 +116,10 @@
         "original":"GTCEu Configuration"
     },
     {
+        "key":"gui.gtceu.autobuild.unplaced_blocks",
+        "original":"Could not place some blocks. Obstructions are highlighted in-world."
+    },
+    {
         "key":"gui.gtceu.machine.creative_computation.max_usage",
         "original":"Max CWU/tick: %s"
     },
@@ -188,6 +208,14 @@
         "original":"sZ: %s, mZ: %s"
     },
     {
+        "key":"gui.gtceu.machine.muffler_obstructed",
+        "original":"Muffler Hatch is Obstructed!"
+    },
+    {
+        "key":"gui.gtceu.machine.muffler_obstructed.tooltip",
+        "original":"Muffler Hatch must have a block of airspace in front of it."
+    },
+    {
         "key":"gui.gtceu.machine.pattern_buffer.shared_inventory.desc.1",
         "original":"Allows powerful automation by storing catalysts"
     },
@@ -196,12 +224,52 @@
         "original":"Shares inserted fluids/gasses/etc. with all patterns within buffer!"
     },
     {
+        "key":"gui.gtceu.terminal.bound_to_controller",
+        "original":"Bound to multiblock controller at (%s, %s, %s)."
+    },
+    {
+        "key":"gui.gtceu.terminal.bound_to_me_network",
+        "original":"Bound to ME network. (%s, %s, %s, %s)"
+    },
+    {
+        "key":"gui.gtceu.terminal.me_network_invalid",
+        "original":"Cannot access ME network."
+    },
+    {
+        "key":"item.gtceu.chipped_glass_gem",
+        "original":"Chipped Glass Gem"
+    },
+    {
+        "key":"item.gtceu.exquisite_glass_gem",
+        "original":"Exquisite Glass Gem"
+    },
+    {
         "key":"item.gtceu.facade_cover.tooltip.0",
         "original":"Decorative Outfit §fCover§r."
     },
     {
+        "key":"item.gtceu.flawed_glass_gem",
+        "original":"Flawed Glass Gem"
+    },
+    {
+        "key":"item.gtceu.flawed_sugar_gem",
+        "original":"Small Sugar Cubes"
+    },
+    {
+        "key":"item.gtceu.flawless_glass_gem",
+        "original":"Flawless Glass Gem"
+    },
+    {
+        "key":"item.gtceu.glass_gem",
+        "original":"Glass Gem"
+    },
+    {
         "key":"item.gtceu.lapotron_crystal",
         "original":"Laptron Crystal"
+    },
+    {
+        "key":"item.gtceu.netherrack_nether_quartz",
+        "original":"Nether Quartz Ore"
     },
     {
         "key":"item.gtceu.smart_item_filter",
@@ -270,6 +338,34 @@
     {
         "key":"material.gtceu.cooperite",
         "original":"Cooperite"
+    },
+    {
+        "key":"material.gtceu.fluid_property.acid",
+        "original":"Acidic! Handle with care!"
+    },
+    {
+        "key":"material.gtceu.fluid_property.cryogenic",
+        "original":"Cryogenic! Handle with care!"
+    },
+    {
+        "key":"material.gtceu.fluid_property.temperature",
+        "original":"Temperature: %s"
+    },
+    {
+        "key":"material.gtceu.fluid_requires_metal_freezing",
+        "original":"Requires metal freezing"
+    },
+    {
+        "key":"material.gtceu.fluid_state.gas",
+        "original":"State: Gaseous"
+    },
+    {
+        "key":"material.gtceu.fluid_state.liquid",
+        "original":"State: Liquid"
+    },
+    {
+        "key":"material.gtceu.fluid_state.plasma",
+        "original":"State: Plasma"
     },
     {
         "key":"material.gtceu.hastelloy_c_276",
@@ -468,11 +564,23 @@
         "original":"Zeron 100"
     },
     {
+        "key":"multiblock.gtceu.part_sharing.disabled",
+        "original":"Multiblock Sharing §4Disabled"
+    },
+    {
+        "key":"multiblock.gtceu.part_sharing.enabled",
+        "original":"Multiblock Sharing §aEnabled"
+    },
+    {
         "key":"tag_prefix.gtceu.buzzsaw_blade",
         "original":"%s Buzzsaw Blade"
     },
     {
         "key":"tooltip.gtceu.player_bind.unknown",
         "original":"Bound to unknown player."
+    },
+    {
+        "key":"tooltip.gtceu.spoilage.spoils_into",
+        "original":"Spoils into:"
     }
 ]
