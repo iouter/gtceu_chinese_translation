@@ -108,8 +108,24 @@
         "original":"Yellow Stripes Block B"
     },
     {
+        "key":"config.gtceu.option.allFluidsHaveBlocks",
+        "original":"allFluidsHaveBlocks"
+    },
+    {
         "key":"config.gtceu.option.blurSampleStep",
         "original":"blurSampleStep"
+    },
+    {
+        "key":"config.gtceu.option.gasesVaporizeOnPlacement",
+        "original":"gasesVaporizeOnPlacement"
+    },
+    {
+        "key":"config.gtceu.option.lowDensityFluidsFlowUp",
+        "original":"lowDensityFluidsFlowUp"
+    },
+    {
+        "key":"config.gtceu.option.lowDensityFluidsRenderUpsideDown",
+        "original":"lowDensityFluidsRenderUpsideDown"
     },
     {
         "key":"config.screen.gtceu",
