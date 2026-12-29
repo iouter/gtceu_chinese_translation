@@ -588,6 +588,10 @@
         "original":"Multiblock Sharing §aEnabled"
     },
     {
+        "key":"recipe_category.gtceu.arc_furnace_recycling",
+        "original":"Arc Scrapping"
+    },
+    {
         "key":"tag_prefix.gtceu.buzzsaw_blade",
         "original":"%s Buzzsaw Blade"
     },

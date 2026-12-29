@@ -146,6 +146,7 @@
   "material.gtceu.zeron_100": "Zeron 100",
   "multiblock.gtceu.part_sharing.disabled": "Multiblock Sharing \u00a74Disabled",
   "multiblock.gtceu.part_sharing.enabled": "Multiblock Sharing \u00a7aEnabled",
+  "recipe_category.gtceu.arc_furnace_recycling": "Arc Scrapping",
   "tag_prefix.gtceu.buzzsaw_blade": "%s Buzzsaw Blade",
   "tooltip.gtceu.player_bind.unknown": "Bound to unknown player.",
   "tooltip.gtceu.spoilage.spoils_into": "Spoils into:"
